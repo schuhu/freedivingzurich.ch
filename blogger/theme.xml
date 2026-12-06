@@ -1443,17 +1443,6 @@
             </b:includable>
           </b:widget>
 
-          <b:widget id='Label1' locked='false' title='Kategorien' type='Label' version='2' visible='true'>
-            <b:includable id='main'>
-              <h2><data:title/></h2>
-              <div class='fz-label-list'>
-                <b:loop values='data:labels' var='label'>
-                  <a expr:href='data:label.url'><data:label.name/></a>
-                </b:loop>
-              </div>
-            </b:includable>
-          </b:widget>
-
           <b:widget id='BlogArchive1' locked='false' title='Archiv' type='BlogArchive' version='2' visible='true'>
             <b:includable id='main'>
               <h2><data:title/></h2>
