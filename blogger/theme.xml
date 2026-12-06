@@ -723,13 +723,28 @@
       background-color: var(--fz-surface-alt);
     }
 
-    #comment-editor {
-      width: 100%;
-      min-height: 280px;
-      display: block;
-      background: #ffffff;
+    .fz-comment-frame-wrap {
+      background-color: #ffffff;
+      color: #0f172a;
       border: 1px solid var(--fz-border);
       border-radius: 0.625rem;
+      padding: 0.25rem;
+      color-scheme: light;
+    }
+
+    .fz-comment-frame-wrap a {
+      color: #0f5f58;
+    }
+
+    #comment-editor {
+      width: 100%;
+      min-height: 140px;
+      display: block;
+      background-color: #ffffff;
+      color: #0f172a;
+      border: 0;
+      border-radius: 0.5rem;
+      color-scheme: light;
     }
 
     #Attribution1,
@@ -1260,8 +1275,10 @@
                 <h3 id='comment-post-message'>Kommentar / Zusage schreiben</h3>
                 <p style='font-size:0.875rem;color:var(--fz-muted);'><data:blogCommentMessage/></p>
                 <data:blogTeamBlogMessage/>
-                <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
-                <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;410px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' title='Kommentar schreiben' width='100%'/>
+                <div class='fz-comment-frame-wrap'>
+                  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+                  <iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;410px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' title='Kommentar schreiben' width='100%'/>
+                </div>
                 <data:post.cmtfpIframe/>
                 <script type='text/javascript'>
                   if (typeof BLOG_CMT_createIframe === &#39;function&#39;) {
