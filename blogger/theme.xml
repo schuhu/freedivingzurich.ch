@@ -1502,26 +1502,6 @@
             </b:includable>
           </b:widget>
         </b:section>
-
-        <div class='fz-card' style='margin-bottom:1rem;'>
-          <h2 style='margin:0 0 0.65rem;font-size:1rem;font-weight:700;'>Wichtige Links</h2>
-          <ul style='list-style:none;margin:0;padding:0;display:grid;gap:0.5rem;font-size:0.875rem;'>
-            <li><a href='/p/trainings.html'>Trainingsorte (Oerlikon, Rümlang, Herrliberg)</a></li>
-            <li>
-              <a aria-label='Instagram @freedivingzurich' class='fz-inline-ig' href='https://www.instagram.com/freedivingzurich/' rel='noopener noreferrer' target='_blank'>
-                <svg aria-hidden='true' fill='none' height='16' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16'>
-                  <rect height='20' rx='5' ry='5' width='20' x='2' y='2' />
-                  <circle cx='12' cy='12' r='4' />
-                  <circle cx='17.5' cy='6.5' fill='currentColor' r='1' stroke='none' />
-                </svg>
-                <span>@freedivingzurich</span>
-              </a>
-            </li>
-            <li style='padding-top:0.5rem;border-top:1px solid var(--fz-border-subtle);'>
-              <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='font-size:0.8125rem;color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Neues Training posten</a>
-            </li>
-          </ul>
-        </div>
       </aside>
     </div>
   </div>
