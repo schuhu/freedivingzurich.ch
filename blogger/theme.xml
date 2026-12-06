@@ -1,0 +1,1212 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' expr:dir='data:blog.languageDirection' lang='de' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8' />
+  <meta content='width=device-width, initial-scale=1' name='viewport' />
+
+  <!-- Dynamic SEO Title -->
+  <b:if cond='data:view.isHomepage'>
+    <title>Freediving Zurich – Freitauchen &amp; Apnoe Training am Zürichsee</title>
+  <b:elseif cond='data:view.isSingleItem'/>
+    <title><data:blog.pageName/> | Freediving Zurich</title>
+  <b:else/>
+    <title><data:blog.pageTitle/></title>
+  </b:if>
+
+  <!-- Dynamic Meta Description with strong German fallback -->
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription' name='description' />
+  <b:else/>
+    <meta content='Offene Apnoe-Community in Zürich: Wöchentliches Pooltraining in Oerlikon &amp; Rümlang sowie Tiefentraining am Zürichsee in Herrliberg. Von neugierigen Einsteigenden bis zu Weltrekordhaltenden.' name='description' />
+  </b:if>
+
+  <!-- Prevent thin archive/search index bloat -->
+  <b:if cond='data:view.isSearch or data:view.isArchive'>
+    <meta content='noindex, follow' name='robots' />
+  </b:if>
+
+  <b:include data='blog' name='all-head-content' />
+
+  <!-- Open Graph & Twitter Card Defaults -->
+  <b:if cond='data:view.isSingleItem'>
+    <meta content='article' property='og:type' />
+  <b:else/>
+    <meta content='website' property='og:type' />
+  </b:if>
+  <meta expr:content='data:blog.canonicalUrl' property='og:url' />
+  <b:if cond='data:view.isHomepage'>
+    <meta content='Freediving Zurich – Freitauchen &amp; Apnoe Training am Zürichsee' property='og:title' />
+  <b:elseif cond='data:view.isSingleItem'/>
+    <meta expr:content='data:blog.pageName + " | Freediving Zurich"' property='og:title' />
+  <b:else/>
+    <meta expr:content='data:blog.pageTitle' property='og:title' />
+  </b:if>
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription' property='og:description' />
+  <b:else/>
+    <meta content='Offene Apnoe-Community in Zürich: Pooltraining (Oerlikon &amp; Rümlang) und Tiefentraining in Herrliberg. Infos für Einsteigende, Regeln &amp; Kurse.' property='og:description' />
+  </b:if>
+  <b:if cond='data:blog.postImageUrl'>
+    <meta expr:content='data:blog.postImageUrl' property='og:image' />
+  <b:else/>
+    <meta content='https://1.bp.blogspot.com/-1i1y0K-bDBM/WwSSZsq4XZI/AAAAAAAABbg/dDLZaZ_VB4Y-g_O6cefPGJKqNhtj4NT6gCK4BGAYYCw/w1200/DJI_0056.JPG' property='og:image' />
+  </b:if>
+  <meta content='summary_large_image' name='twitter:card' />
+
+  <!-- Google Analytics 4 Only (Legacy Universal Analytics removed) -->
+  <script async='async' src='https://www.googletagmanager.com/gtag/js?id=G-MG3XXH4818'></script>
+  <script>
+    //<![CDATA[
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MG3XXH4818');
+    //]]>
+  </script>
+
+  <!-- Structured Data: SportsOrganization -->
+  <script type='application/ld+json'>
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsOrganization",
+      "name": "Freediving Zurich",
+      "url": "https://www.freedivingzurich.ch/",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png",
+      "sport": "Freediving",
+      "email": "mailto:freedivingzurich@gmail.com",
+      "description": "Offene, nicht-kommerzielle Apnoe- und Freediving-Community in Zürich für Pooltraining und Tiefentraining im Zürichsee.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Zürich",
+        "addressRegion": "ZH",
+        "addressCountry": "CH"
+      },
+      "sameAs": [
+        "https://www.instagram.com/freedivingzurich/",
+        "https://www.facebook.com/groups/freedivingzurich/",
+        "https://www.youtube.com/playlist?list=PLqF8s7P5p4X2jX9"
+      ]
+    }
+  </script>
+
+  <!-- Theme Palette & Responsive CSS -->
+  <b:skin><![CDATA[
+    /*
+    <Variable name="keycolor" description="Main Color" type="color" default="#0b4f4a" value="#0b4f4a"/>
+    */
+
+    :root {
+      --fz-bg: #f8fafc;
+      --fz-surface: rgba(255, 255, 255, 0.96);
+      --fz-surface-alt: #f1f5f9;
+      --fz-border: #cbd5e1;
+      --fz-border-subtle: #e2e8f0;
+      --fz-ink: #0f172a;
+      --fz-muted: #475569;
+      --fz-brand: #0b4f4a;
+      --fz-brand-accent: #0f766e;
+      --fz-brand-soft: #ccfbf1;
+      --fz-brand-ink: #0f5f58;
+      --fz-cta: #d97706;
+      --fz-cta-hover: #b45309;
+      --fz-cta-ink: #ffffff;
+      --fz-badge-bg: #f0fdfa;
+      --fz-badge-border: #99f6e4;
+      --fz-badge-ink: #115e59;
+      --fz-focus: #0d9488;
+      --fz-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --fz-lake-bg: url("https://1.bp.blogspot.com/-1i1y0K-bDBM/WwSSZsq4XZI/AAAAAAAABbg/dDLZaZ_VB4Y-g_O6cefPGJKqNhtj4NT6gCK4BGAYYCw/w1600/DJI_0056.JPG");
+      --fz-backdrop-overlay: linear-gradient(rgba(248, 250, 252, 0.92), rgba(248, 250, 252, 0.94));
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --fz-bg: #061818;
+        --fz-surface: rgba(10, 32, 33, 0.93);
+        --fz-surface-alt: rgba(15, 45, 47, 0.93);
+        --fz-border: #1e4e50;
+        --fz-border-subtle: #143a3c;
+        --fz-ink: #f1f5f9;
+        --fz-muted: #94a3b8;
+        --fz-brand: #2dd4bf;
+        --fz-brand-accent: #14b8a6;
+        --fz-brand-soft: rgba(20, 184, 166, 0.16);
+        --fz-brand-ink: #5eead4;
+        --fz-cta: #f59e0b;
+        --fz-cta-hover: #fbbf24;
+        --fz-cta-ink: #061818;
+        --fz-badge-bg: rgba(45, 212, 191, 0.12);
+        --fz-badge-border: rgba(45, 212, 191, 0.35);
+        --fz-badge-ink: #5eead4;
+        --fz-focus: #2dd4bf;
+        --fz-shadow: 0 4px 16px rgba(2, 6, 23, 0.45);
+        --fz-backdrop-overlay: linear-gradient(rgba(6, 24, 24, 0.84), rgba(6, 24, 24, 0.90));
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --fz-bg: #061818;
+      --fz-surface: rgba(10, 32, 33, 0.93);
+      --fz-surface-alt: rgba(15, 45, 47, 0.93);
+      --fz-border: #1e4e50;
+      --fz-border-subtle: #143a3c;
+      --fz-ink: #f1f5f9;
+      --fz-muted: #94a3b8;
+      --fz-brand: #2dd4bf;
+      --fz-brand-accent: #14b8a6;
+      --fz-brand-soft: rgba(20, 184, 166, 0.16);
+      --fz-brand-ink: #5eead4;
+      --fz-cta: #f59e0b;
+      --fz-cta-hover: #fbbf24;
+      --fz-cta-ink: #061818;
+      --fz-badge-bg: rgba(45, 212, 191, 0.12);
+      --fz-badge-border: rgba(45, 212, 191, 0.35);
+      --fz-badge-ink: #5eead4;
+      --fz-focus: #2dd4bf;
+      --fz-shadow: 0 4px 16px rgba(2, 6, 23, 0.45);
+      --fz-backdrop-overlay: linear-gradient(rgba(6, 24, 24, 0.84), rgba(6, 24, 24, 0.90));
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100dvh;
+      background-color: var(--fz-bg);
+      background-image: var(--fz-backdrop-overlay), var(--fz-lake-bg);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: var(--fz-ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: clip;
+    }
+
+    :is(a, button, input, select, textarea, summary):focus-visible {
+      outline: 2px solid var(--fz-focus);
+      outline-offset: 2px;
+    }
+
+    img, video, iframe {
+      max-width: 100%;
+    }
+
+    a {
+      color: var(--fz-brand-ink);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .fz-logo-adaptive {
+        filter: invert(1);
+      }
+    }
+
+    :root[data-theme="dark"] .fz-logo-adaptive {
+      filter: invert(1);
+    }
+
+    /* Sticky Header & Single Semantic Navigation */
+    .fz-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: var(--fz-surface);
+      border-bottom: 1px solid var(--fz-border-subtle);
+      backdrop-filter: blur(8px);
+    }
+
+    .fz-header-inner {
+      max-width: 1120px;
+      margin-inline: auto;
+      padding: 0.75rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .fz-brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--fz-ink);
+      min-height: 44px;
+    }
+
+    .fz-brand-logo {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .fz-brand-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+      line-height: 1.2;
+      color: var(--fz-ink);
+    }
+
+    .fz-brand-sub {
+      font-size: 0.75rem;
+      line-height: 1.2;
+      color: var(--fz-muted);
+    }
+
+    .fz-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .fz-icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--fz-border);
+      background-color: var(--fz-surface-alt);
+      color: var(--fz-ink);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+
+    .fz-nav-panel {
+      display: none;
+      width: 100%;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--fz-border-subtle);
+    }
+
+    .fz-nav-panel.is-open {
+      display: block;
+    }
+
+    .fz-nav-panel ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .fz-nav-panel li a {
+      display: inline-flex;
+      align-items: center;
+      width: 100%;
+      min-height: 44px;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--fz-muted);
+      text-decoration: none;
+    }
+
+    .fz-nav-panel li a:hover {
+      color: var(--fz-ink);
+      background-color: var(--fz-surface-alt);
+    }
+
+    .fz-nav-panel li.selected a,
+    .fz-nav-panel li a[aria-current="page"] {
+      color: var(--fz-brand-ink);
+      background-color: var(--fz-brand-soft);
+      font-weight: 700;
+      box-shadow: inset 3px 0 0 var(--fz-brand-accent);
+    }
+
+    @media (min-width: 860px) {
+      .fz-header-inner {
+        flex-wrap: nowrap;
+        padding: 0.75rem 1.5rem;
+      }
+
+      #fz-menu-toggle {
+        display: none;
+      }
+
+      .fz-nav-panel {
+        display: flex !important;
+        width: auto;
+        padding-top: 0;
+        border-top: 0;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .fz-nav-panel ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.2rem;
+      }
+
+      .fz-nav-panel li a {
+        width: auto;
+        min-height: 40px;
+        padding: 0.45rem 0.7rem;
+        white-space: nowrap;
+      }
+
+      .fz-nav-panel li.selected a,
+      .fz-nav-panel li a[aria-current="page"] {
+        box-shadow: inset 0 -2px 0 var(--fz-brand-accent);
+      }
+    }
+
+    /* Homepage Hero */
+    .fz-hero {
+      position: relative;
+      overflow: hidden;
+      background-color: #062d2e;
+      background-image: linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.58) 55%, rgba(6, 45, 46, 0.25) 100%), var(--fz-lake-bg);
+      background-size: cover;
+      background-position: center 52%;
+      color: #ffffff;
+    }
+
+    .fz-hero-inner {
+      max-width: 1120px;
+      margin-inline: auto;
+      padding: 2.5rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .fz-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      margin-bottom: 0.75rem;
+    }
+
+    .fz-hero h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.85rem, 1.25rem + 2.5vw, 2.75rem);
+      line-height: 1.15;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .fz-hero p {
+      margin: 0 0 1.5rem;
+      max-width: 40rem;
+      font-size: 1.05rem;
+      color: #ccfbf1;
+    }
+
+    .fz-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .fz-hero-emblem {
+      display: none;
+      padding: 0.75rem;
+      border-radius: 9999px;
+      background: rgba(4, 28, 29, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(6px);
+      flex-shrink: 0;
+    }
+
+    .fz-hero-emblem img {
+      width: 96px;
+      height: 96px;
+      object-fit: contain;
+      filter: invert(1);
+      display: block;
+    }
+
+    @media (min-width: 820px) {
+      .fz-hero-inner {
+        padding: 3.25rem 1.5rem;
+      }
+
+      .fz-hero-emblem {
+        display: flex;
+      }
+    }
+
+    /* Buttons */
+    .fz-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 44px;
+      padding: 0.625rem 1.25rem;
+      border-radius: 0.625rem;
+      background-color: var(--fz-cta);
+      color: var(--fz-cta-ink);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .fz-btn-primary:hover {
+      background-color: var(--fz-cta-hover);
+    }
+
+    .fz-btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 44px;
+      padding: 0.625rem 1.25rem;
+      border-radius: 0.625rem;
+      background-color: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+    }
+
+    .fz-btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.24);
+    }
+
+    /* Layout Container & Cards */
+    .fz-container {
+      max-width: 1120px;
+      margin-inline: auto;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    .fz-quick-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .fz-content-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    @media (min-width: 860px) {
+      .fz-container {
+        padding: 2rem 1.5rem 3.5rem;
+      }
+
+      .fz-quick-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .fz-content-grid {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 2rem;
+      }
+    }
+
+    .fz-card {
+      background-color: var(--fz-surface);
+      border: 1px solid var(--fz-border-subtle);
+      border-radius: 0.875rem;
+      padding: 1.25rem;
+      box-shadow: var(--fz-shadow);
+    }
+
+    .fz-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.375rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-decoration: none;
+      background-color: var(--fz-badge-bg);
+      border: 1px solid var(--fz-badge-border);
+      color: var(--fz-badge-ink);
+    }
+
+    /* Blog Posts & Pages */
+    .fz-status-msg {
+      margin-bottom: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 0.625rem;
+      background-color: var(--fz-surface);
+      border: 1px solid var(--fz-border-subtle);
+      font-size: 0.875rem;
+      color: var(--fz-muted);
+    }
+
+    .fz-post {
+      margin-bottom: 1.25rem;
+    }
+
+    .fz-post-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--fz-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .fz-post-title {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.25rem, 1.05rem + 0.9vw, 1.75rem);
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--fz-ink);
+    }
+
+    .fz-post-title a {
+      color: var(--fz-ink);
+      text-decoration: none;
+    }
+
+    .fz-post-title a:hover {
+      text-decoration: underline;
+    }
+
+    .fz-post-body {
+      color: var(--fz-ink);
+      font-size: 1rem;
+      overflow-wrap: anywhere;
+    }
+
+    .fz-post-body iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      min-height: 240px;
+      border: 0;
+      border-radius: 0.625rem;
+    }
+
+    .fz-post-footer {
+      margin-top: 1rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--fz-border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.875rem;
+      color: var(--fz-muted);
+    }
+
+    .fz-comment-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-height: 40px;
+      padding: 0.4rem 0.85rem;
+      border-radius: 0.5rem;
+      background-color: var(--fz-surface-alt);
+      border: 1px solid var(--fz-border);
+      color: var(--fz-ink);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+
+    .fz-comment-cta:hover {
+      border-color: var(--fz-brand-accent);
+      color: var(--fz-brand-ink);
+    }
+
+    /* Native Blogger Comments */
+    .comments {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--fz-border-subtle);
+    }
+
+    .comments h3, .comments h4 {
+      margin: 0 0 1rem;
+      font-size: 1.15rem;
+      color: var(--fz-ink);
+    }
+
+    .comments .comment-block {
+      margin-bottom: 0.75rem;
+      padding: 0.875rem;
+      border-radius: 0.625rem;
+      background-color: var(--fz-surface-alt);
+    }
+
+    #comment-editor {
+      width: 100%;
+      min-height: 260px;
+      border: 0;
+    }
+
+    /* Pagination */
+    .blog-pager {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .blog-pager a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      background-color: var(--fz-surface);
+      border: 1px solid var(--fz-border);
+      color: var(--fz-ink);
+      font-weight: 600;
+      font-size: 0.875rem;
+      text-decoration: none;
+    }
+
+    /* Sidebar Widgets */
+    .fz-sidebar .widget {
+      background-color: var(--fz-surface);
+      border: 1px solid var(--fz-border-subtle);
+      border-radius: 0.875rem;
+      padding: 1.125rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--fz-shadow);
+    }
+
+    .fz-sidebar .widget > h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--fz-ink);
+    }
+
+    .fz-search-form {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .fz-input {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--fz-border);
+      background-color: var(--fz-surface);
+      color: var(--fz-ink);
+      font-size: 1rem;
+    }
+
+    .fz-label-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .fz-label-list a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0.25rem 0.7rem;
+      border-radius: 9999px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      background-color: var(--fz-surface-alt);
+      border: 1px solid var(--fz-border-subtle);
+      color: var(--fz-ink);
+      text-decoration: none;
+    }
+
+    .fz-label-list a:hover {
+      border-color: var(--fz-brand-accent);
+      color: var(--fz-brand-ink);
+    }
+
+    /* Native FAQ Accordions for /p/rules-faq.html */
+    .fz-accordion details {
+      background-color: var(--fz-surface);
+      border: 1px solid var(--fz-border-subtle);
+      border-radius: 0.75rem;
+      margin-bottom: 0.75rem;
+      overflow: hidden;
+    }
+
+    .fz-accordion summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-height: 52px;
+      padding: 0.875rem 1.125rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .fz-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .fz-accordion summary::before {
+      content: "";
+      inline-size: 0.85em;
+      block-size: 0.85em;
+      flex-shrink: 0;
+      background-color: var(--fz-brand-accent);
+      clip-path: polygon(15% 25%, 50% 65%, 85% 25%, 100% 40%, 50% 90%, 0% 40%);
+      rotate: -90deg;
+    }
+
+    .fz-accordion details[open] > summary::before {
+      rotate: 0deg;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .fz-accordion summary::before {
+        transition: rotate 0.2s ease;
+      }
+      .fz-accordion details::details-content {
+        interpolate-size: allow-keywords;
+        overflow: clip;
+        contain: layout;
+        transition: block-size, content-visibility, display;
+        transition-duration: 0.25s;
+        transition-timing-function: ease-in-out;
+        transition-behavior: allow-discrete;
+      }
+    }
+
+    .fz-accordion details:not([open])::details-content {
+      block-size: 0;
+    }
+
+    .fz-accordion-body {
+      padding: 0.875rem 1.125rem 1.125rem 2.5rem;
+      border-top: 1px solid var(--fz-border-subtle);
+      color: var(--fz-muted);
+    }
+
+    /* Footer */
+    .fz-footer {
+      background-color: var(--fz-surface);
+      border-top: 1px solid var(--fz-border-subtle);
+      margin-top: 2rem;
+    }
+
+    .fz-footer-inner {
+      max-width: 1120px;
+      margin-inline: auto;
+      padding: 1.5rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8125rem;
+      color: var(--fz-muted);
+    }
+
+    .fz-footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .fz-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .fz-inline-ig {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      color: var(--fz-brand-ink);
+      font-weight: 600;
+    }
+
+    .fz-inline-ig:hover {
+      text-decoration: underline;
+    }
+  ]]></b:skin>
+</head>
+
+<body>
+  <!-- Sticky Header + Primary Navigation (#PageList1) -->
+  <header class='fz-header'>
+    <div class='fz-header-inner'>
+      <b:section id='header-section' maxwidgets='1' showaddelement='no'>
+        <b:widget id='Header1' locked='true' title='Freediving Zurich (Header)' type='Header' version='2' visible='true'>
+          <b:includable id='main'>
+            <a class='fz-brand-link' expr:href='data:blog.homepageUrl'>
+              <img alt='Freediving Zurich – Duck Dive Like a Pro' class='fz-brand-logo fz-logo-adaptive' height='44' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='44' />
+              <div>
+                <div class='fz-brand-title'><data:title/></div>
+                <div class='fz-brand-sub'>Apnoe · Pool &amp; Zürichsee</div>
+              </div>
+            </a>
+          </b:includable>
+        </b:widget>
+      </b:section>
+
+      <div class='fz-header-actions'>
+        <button aria-label='Farbschema wechseln' class='fz-icon-btn' id='fz-theme-toggle' type='button'>◐</button>
+        <button aria-controls='fz-primary-nav' aria-expanded='false' class='fz-icon-btn' id='fz-menu-toggle' type='button'>
+          <svg aria-hidden='true' fill='none' height='18' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24' width='18'>
+            <line x1='3' x2='21' y1='6' y2='6' />
+            <line x1='3' x2='21' y1='12' y2='12' />
+            <line x1='3' x2='21' y1='18' y2='18' />
+          </svg>
+          <span>Menü</span>
+        </button>
+      </div>
+
+      <nav aria-label='Hauptnavigation' class='fz-nav-panel' id='fz-primary-nav'>
+        <b:section id='nav-section' maxwidgets='1' showaddelement='no'>
+          <b:widget id='PageList1' locked='false' title='Navigation' type='PageList' version='2' visible='true'>
+            <b:includable id='main'>
+              <ul>
+                <b:loop values='data:links' var='link'>
+                  <b:if cond='data:link.isCurrentPage'>
+                    <li class='selected'><a aria-current='page' expr:href='data:link.href'><data:link.title/></a></li>
+                  <b:else/>
+                    <li><a expr:href='data:link.href'><data:link.title/></a></li>
+                  </b:if>
+                </b:loop>
+              </ul>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Homepage-Only Contained Hero Banner -->
+  <b:if cond='data:view.isHomepage'>
+    <section class='fz-hero'>
+      <div class='fz-hero-inner'>
+        <div>
+          <div class='fz-hero-badge'>Offene Apnoe-Community seit 2018 · Zürich &amp; Zürichsee</div>
+          <h1>Freediving Zurich</h1>
+          <p>
+            Nicht-kommerzielle Gruppe für Freitauchen &amp; Apnoetraining in Zürich — von neugierigen Einsteigenden bis zu Weltrekordhaltenden. Gemeinsam sicher im Pool und im See trainieren.
+          </p>
+          <div class='fz-hero-actions'>
+            <a class='fz-btn-primary' href='#fz-feed'>Nächste Trainings ansehen</a>
+            <a class='fz-btn-secondary' href='/p/rules-faq.html'>Erstes Mal dabei? Regeln &amp; FAQ</a>
+          </div>
+        </div>
+        <div class='fz-hero-emblem'>
+          <img alt='Freediving Zurich – Duck Dive Like a Pro' height='96' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='96' />
+        </div>
+      </div>
+    </section>
+  </b:if>
+
+  <!-- Main Content & Compact Sidebar -->
+  <div class='fz-container' id='fz-feed'>
+    <b:if cond='data:view.isHomepage'>
+      <section aria-label='Trainingsübersicht' class='fz-quick-grid'>
+        <div class='fz-card'>
+          <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
+            <span class='fz-badge'>Winter · Okt–Apr</span>
+            <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>Pool (STA / DYN)</span>
+          </div>
+          <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Hallenbad Oerlikon &amp; Rümlang</h2>
+          <p style='margin:0;font-size:0.875rem;color:var(--fz-muted);'>Regelmässige Abend- &amp; Wochenend-Sessions mit gemeinsamen Sicherheitsbuddies.</p>
+        </div>
+
+        <div class='fz-card'>
+          <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
+            <span class='fz-badge'>Sommer · Mai–Okt</span>
+            <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>See (CWT / FIM)</span>
+          </div>
+          <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Zürichsee Herrliberg</h2>
+          <p style='margin:0;font-size:0.875rem;color:var(--fz-muted);'>Bojen- &amp; Tiefentraining beim Grossen Parkplatz. Lanyard und Buddy-Check Pflicht.</p>
+        </div>
+
+        <div class='fz-card'>
+          <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
+            <span class='fz-badge'>Einstieg &amp; Kurse</span>
+            <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>AIDA / CMAS</span>
+          </div>
+          <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Zertifizierte Instruktoren</h2>
+          <p style='margin:0 0 0.4rem;font-size:0.875rem;color:var(--fz-muted);'>Noch nie apnoe getaucht? Starte mit einem Grundkurs bei unseren Instruktoren.</p>
+          <a href='/p/kurse.html' style='font-size:0.8125rem;font-weight:700;'>Kurse &amp; Team ansehen →</a>
+        </div>
+      </section>
+    </b:if>
+
+    <div class='fz-content-grid'>
+      <main id='main-content'>
+        <b:section id='main-section' showaddelement='yes'>
+          <b:widget id='Blog1' locked='true' title='Blogposts' type='Blog' version='2' visible='true'>
+            <b:includable id='main'>
+              <b:if cond='data:navMessage'>
+                <div class='fz-status-msg'><data:navMessage/></div>
+              </b:if>
+
+              <b:loop values='data:posts' var='post'>
+                <article class='fz-card fz-post'>
+                  <div class='fz-post-meta'>
+                    <b:if cond='data:post.dateHeader'>
+                      <time expr:datetime='data:post.date.iso8601'><data:post.dateHeader/></time>
+                    <b:else/>
+                      <time expr:datetime='data:post.date.iso8601'><data:post.date/></time>
+                    </b:if>
+                    <b:if cond='data:post.labels'>
+                      <div style='display:flex;flex-wrap:wrap;gap:0.35rem;'>
+                        <b:loop values='data:post.labels' var='label'>
+                          <a class='fz-badge' expr:href='data:label.url' rel='tag'><data:label.name/></a>
+                        </b:loop>
+                      </div>
+                    </b:if>
+                  </div>
+
+                  <!-- Proper Heading Semantics: sole h1 on single item/page, h2 on feed -->
+                  <b:if cond='data:view.isSingleItem'>
+                    <h1 class='fz-post-title'><data:post.title/></h1>
+                  <b:else/>
+                    <h2 class='fz-post-title'>
+                      <a expr:href='data:post.url'><data:post.title/></a>
+                    </h2>
+                  </b:if>
+
+                  <div class='fz-post-body'>
+                    <data:post.body/>
+                  </div>
+
+                  <b:if cond='not data:view.isPage'>
+                    <div class='fz-post-footer'>
+                      <span>Von <strong><data:post.author.name/></strong></span>
+                      <b:if cond='data:post.allowComments'>
+                        <a class='fz-comment-cta' expr:href='data:post.commentsUrl'>
+                          💬 <data:post.numberOfComments/> Kommentare / Zusage
+                        </a>
+                      </b:if>
+                    </div>
+                  </b:if>
+
+                  <b:if cond='data:view.isSingleItem and data:post.allowComments'>
+                    <b:include data='post' name='commentPicker' />
+                  </b:if>
+                </article>
+              </b:loop>
+
+              <b:if cond='data:view.isMultipleItems'>
+                <nav aria-label='Beitragsnavigation' class='blog-pager'>
+                  <b:if cond='data:newerPageUrl'>
+                    <a expr:href='data:newerPageUrl'>← Neuere Trainings</a>
+                  <b:else/>
+                    <span/>
+                  </b:if>
+                  <b:if cond='data:olderPageUrl'>
+                    <a expr:href='data:olderPageUrl'>Ältere Trainings →</a>
+                  </b:if>
+                </nav>
+              </b:if>
+            </b:includable>
+
+            <b:includable id='commentPicker' var='post'>
+              <section aria-labelledby='comments-title' class='comments' id='comments'>
+                <h2 id='comments-title'>Kommentare &amp; Zusagen (<data:post.numberOfComments/>)</h2>
+                <b:if cond='data:post.comments'>
+                  <b:loop values='data:post.comments' var='comment'>
+                    <div class='comment-block' expr:id='data:comment.anchorName'>
+                      <div style='display:flex;justify-content:space-between;gap:0.5rem;font-size:0.8125rem;margin-bottom:0.25rem;'>
+                        <strong><data:comment.author/></strong>
+                        <span style='color:var(--fz-muted);'><data:comment.timestamp/></span>
+                      </div>
+                      <div><data:comment.body/></div>
+                    </div>
+                  </b:loop>
+                </b:if>
+                <b:if cond='data:post.allowNewComments'>
+                  <div style='margin-top:1rem;'>
+                    <iframe class='blogger-iframe-colorize blogger-comment-from-post' expr:src='data:post.commentFormIframeSrc' id='comment-editor' name='comment-editor' title='Kommentar schreiben'/>
+                  </div>
+                </b:if>
+              </section>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </main>
+
+      <!-- Compact Sidebar -->
+      <aside aria-label='Seitenleiste' class='fz-sidebar'>
+        <b:section id='sidebar-section' showaddelement='yes'>
+          <b:widget id='BlogSearch1' locked='false' title='Trainings durchsuchen' type='BlogSearch' version='2' visible='true'>
+            <b:includable id='main'>
+              <h2><data:title/></h2>
+              <form class='fz-search-form' expr:action='data:blog.searchUrl'>
+                <input aria-label='Trainings durchsuchen' class='fz-input' expr:value='data:view.isSearch ? data:view.search.query : ""' name='q' placeholder='z.B. Oerlikon, Rümlang...' type='search' />
+                <button class='fz-btn-primary' type='submit'>Los</button>
+              </form>
+            </b:includable>
+          </b:widget>
+
+          <b:widget id='HTML1' locked='false' title='Neu bei Freediving Zurich?' type='HTML' version='2' visible='true'>
+            <b:includable id='main'>
+              <h2><data:title/></h2>
+              <ol style='margin:0;padding-left:1.15rem;font-size:0.875rem;color:var(--fz-muted);display:grid;gap:0.45rem;'>
+                <li>Lies kurz die <a href='/p/rules-faq.html'>Sicherheitsregeln &amp; FAQ</a>.</li>
+                <li>Öffne ein Training und melde dich per Kommentar als Neuling an.</li>
+                <li>Bring Maske, Flossen &amp; Badesachen mit (1:1 Buddy-System).</li>
+              </ol>
+            </b:includable>
+          </b:widget>
+
+          <b:widget id='Label1' locked='false' title='Kategorien' type='Label' version='2' visible='true'>
+            <b:includable id='main'>
+              <h2><data:title/></h2>
+              <div class='fz-label-list'>
+                <b:loop values='data:labels' var='label'>
+                  <a expr:href='data:label.url'><data:label.name/></a>
+                </b:loop>
+              </div>
+            </b:includable>
+          </b:widget>
+
+          <b:widget id='BlogArchive1' locked='false' title='Archiv' type='BlogArchive' version='2' visible='true'>
+            <b:includable id='main'>
+              <h2><data:title/></h2>
+              <select aria-label='Archivjahr wählen' class='fz-input' onchange='if(this.value)window.location.href=this.value;'>
+                <option value=''>Archiv auswählen...</option>
+                <b:loop values='data:data' var='i'>
+                  <option expr:value='data:i.url'><data:i.name/> (<data:i.post-count/>)</option>
+                </b:loop>
+              </select>
+            </b:includable>
+          </b:widget>
+
+          <b:widget id='HTML2' locked='false' title='Wichtige Links' type='HTML' version='2' visible='true'>
+            <b:includable id='main'>
+              <h2><data:title/></h2>
+              <ul style='list-style:none;margin:0;padding:0;display:grid;gap:0.5rem;font-size:0.875rem;'>
+                <li><a href='/p/trainings.html'>Trainingsorte (Oerlikon, Rümlang, Herrliberg)</a></li>
+                <li><a href='/p/cmas.html'>CMAS Schweizer Rekorde ab 1.1.2019</a></li>
+                <li>
+                  <a aria-label='Instagram @freedivingzurich' class='fz-inline-ig' href='https://www.instagram.com/freedivingzurich/' rel='noopener noreferrer' target='_blank'>
+                    <svg aria-hidden='true' fill='none' height='16' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16'>
+                      <rect height='20' rx='5' ry='5' width='20' x='2' y='2' />
+                      <circle cx='12' cy='12' r='4' />
+                      <circle cx='17.5' cy='6.5' fill='currentColor' r='1' stroke='none' />
+                    </svg>
+                    <span>@freedivingzurich</span>
+                  </a>
+                </li>
+                <li style='padding-top:0.5rem;border-top:1px solid var(--fz-border-subtle);'>
+                  <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='font-size:0.8125rem;color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Neues Training posten</a>
+                </li>
+              </ul>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Clean Footer with Official Logo, Instagram Icon & Subtle New Post Link -->
+  <footer class='fz-footer'>
+    <div class='fz-footer-inner'>
+      <div class='fz-footer-brand'>
+        <img alt='Freediving Zurich Logo' class='fz-logo-adaptive' height='32' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='32' />
+        <span><strong style='color:var(--fz-ink);'>Freediving Zurich</strong> · Duck Dive Like a Pro ·</span>
+        <a aria-label='Instagram @freedivingzurich' class='fz-inline-ig' href='https://www.instagram.com/freedivingzurich/' rel='noopener noreferrer' target='_blank'>
+          <svg aria-hidden='true' fill='none' height='15' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='15'>
+            <rect height='20' rx='5' ry='5' width='20' x='2' y='2' />
+            <circle cx='12' cy='12' r='4' />
+            <circle cx='17.5' cy='6.5' fill='currentColor' r='1' stroke='none' />
+          </svg>
+          <span>@freedivingzurich</span>
+        </a>
+      </div>
+
+      <div class='fz-footer-links'>
+        <a href='/p/rules-faq.html'>Regeln &amp; Sicherheit</a>
+        <a href='/p/kurse.html'>Kontakt &amp; Kurse</a>
+        <a href='/p/about.html'>Über uns</a>
+        <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Training posten</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    //<![CDATA[
+    (function () {
+      var menuBtn = document.getElementById('fz-menu-toggle');
+      var navPanel = document.getElementById('fz-primary-nav');
+      if (menuBtn && navPanel) {
+        menuBtn.addEventListener('click', function () {
+          var isOpen = navPanel.classList.toggle('is-open');
+          menuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && navPanel.classList.contains('is-open')) {
+            navPanel.classList.remove('is-open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.focus();
+          }
+        });
+      }
+
+      var themeBtn = document.getElementById('fz-theme-toggle');
+      var saved = null;
+      try { saved = localStorage.getItem('fz-theme'); } catch (err) {}
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var cur = document.documentElement.getAttribute('data-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var next = (cur === 'dark' || (!cur && prefersDark)) ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try { localStorage.setItem('fz-theme', next); } catch (err) {}
+        });
+      }
+    })();
+    //]]>
+  </script>
+</body>
+</html>
