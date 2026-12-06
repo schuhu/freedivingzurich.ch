@@ -14,10 +14,8 @@
     <title><data:blog.pageTitle/></title>
   </b:if>
 
-  <!-- Dynamic Meta Description with strong German fallback -->
-  <b:if cond='data:blog.metaDescription'>
-    <meta expr:content='data:blog.metaDescription' name='description' />
-  <b:else/>
+  <!-- Dynamic Meta Description fallback only when Blogger has none -->
+  <b:if cond='not data:blog.metaDescription'>
     <meta content='Offene Apnoe-Community in Zürich: Wöchentliches Pooltraining in Oerlikon &amp; Rümlang sowie Tiefentraining am Zürichsee in Herrliberg. Von neugierigen Einsteigenden bis zu Weltrekordhaltenden.' name='description' />
   </b:if>
 
@@ -28,24 +26,11 @@
 
   <b:include data='blog' name='all-head-content' />
 
-  <!-- Open Graph & Twitter Card Defaults -->
+  <!-- Open Graph & Twitter Card additions (all-head-content already outputs og:url, og:title, og:description) -->
   <b:if cond='data:view.isSingleItem'>
     <meta content='article' property='og:type' />
   <b:else/>
     <meta content='website' property='og:type' />
-  </b:if>
-  <meta expr:content='data:blog.canonicalUrl' property='og:url' />
-  <b:if cond='data:view.isHomepage'>
-    <meta content='Freediving Zurich – Freitauchen &amp; Apnoe Training am Zürichsee' property='og:title' />
-  <b:elseif cond='data:view.isSingleItem'/>
-    <meta expr:content='data:blog.pageName + " | Freediving Zurich"' property='og:title' />
-  <b:else/>
-    <meta expr:content='data:blog.pageTitle' property='og:title' />
-  </b:if>
-  <b:if cond='data:blog.metaDescription'>
-    <meta expr:content='data:blog.metaDescription' property='og:description' />
-  <b:else/>
-    <meta content='Offene Apnoe-Community in Zürich: Pooltraining (Oerlikon &amp; Rümlang) und Tiefentraining in Herrliberg. Infos für Einsteigende, Regeln &amp; Kurse.' property='og:description' />
   </b:if>
   <b:if cond='data:blog.postImageUrl'>
     <meta expr:content='data:blog.postImageUrl' property='og:image' />
@@ -83,9 +68,9 @@
         "addressCountry": "CH"
       },
       "sameAs": [
+        "https://www.facebook.com/freedivingzurich",
         "https://www.instagram.com/freedivingzurich/",
-        "https://www.facebook.com/groups/freedivingzurich/",
-        "https://www.youtube.com/playlist?list=PLqF8s7P5p4X2jX9"
+        "https://www.youtube.com/channel/UCmO8o4ViZK-zx8L7-l3XX9A"
       ]
     }
   </script>
@@ -227,7 +212,7 @@
     }
 
     .fz-header-inner {
-      max-width: 1120px;
+      max-width: 1240px;
       margin-inline: auto;
       padding: 0.75rem 1rem;
       display: flex;
@@ -335,7 +320,7 @@
       box-shadow: inset 3px 0 0 var(--fz-brand-accent);
     }
 
-    @media (min-width: 860px) {
+    @media (min-width: 1120px) {
       .fz-header-inner {
         flex-wrap: nowrap;
         padding: 0.75rem 1.5rem;
@@ -351,20 +336,21 @@
         padding-top: 0;
         border-top: 0;
         align-items: center;
-        gap: 0.5rem;
+        gap: 0.35rem;
       }
 
       .fz-nav-panel ul {
         flex-direction: row;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
         align-items: center;
-        gap: 0.2rem;
+        gap: 0.15rem;
       }
 
       .fz-nav-panel li a {
         width: auto;
         min-height: 40px;
-        padding: 0.45rem 0.7rem;
+        padding: 0.45rem 0.55rem;
+        font-size: 0.875rem;
         white-space: nowrap;
       }
 
@@ -673,8 +659,95 @@
 
     #comment-editor {
       width: 100%;
-      min-height: 260px;
-      border: 0;
+      min-height: 280px;
+      display: block;
+      background: #ffffff;
+      border: 1px solid var(--fz-border);
+      border-radius: 0.625rem;
+    }
+
+    .Attribution {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--fz-muted);
+      margin-top: 1rem;
+    }
+
+    .Attribution svg {
+      width: 20px;
+      height: 20px;
+      vertical-align: middle;
+      fill: currentColor;
+    }
+
+    .comments .comment-thread ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .comments .comment-thread .comment {
+      margin-bottom: 0.75rem;
+      padding: 0.875rem;
+      border-radius: 0.625rem;
+      background-color: var(--fz-surface-alt);
+    }
+
+    .comments .comment-thread .comment-replies {
+      margin-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .comments .comment-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .comments .avatar-image-container {
+      float: left;
+      margin-right: 0.65rem;
+      width: 36px;
+      height: 36px;
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+
+    .comments .comment-content {
+      margin: 0.25rem 0 0.5rem;
+      overflow-wrap: anywhere;
+    }
+
+    .comments .comment-actions a,
+    .comments .continue a {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      margin-right: 0.75rem;
+    }
+
+    .fz-archive-list,
+    .fz-archive-list ul {
+      list-style: none;
+      margin: 0;
+      padding-left: 0.75rem;
+    }
+
+    .fz-archive-list > ul {
+      padding-left: 0;
+    }
+
+    .fz-archive-list li {
+      margin: 0.25rem 0;
+      font-size: 0.875rem;
+    }
+
+    .fz-archive-list .toggle {
+      text-decoration: none;
+      color: var(--fz-muted);
+      margin-right: 0.25rem;
     }
 
     /* Pagination */
@@ -988,20 +1061,22 @@
 
               <b:loop values='data:posts' var='post'>
                 <article class='fz-card fz-post'>
-                  <div class='fz-post-meta'>
-                    <b:if cond='data:post.dateHeader'>
-                      <time expr:datetime='data:post.date.iso8601'><data:post.dateHeader/></time>
-                    <b:else/>
-                      <time expr:datetime='data:post.date.iso8601'><data:post.date/></time>
-                    </b:if>
-                    <b:if cond='data:post.labels'>
-                      <div style='display:flex;flex-wrap:wrap;gap:0.35rem;'>
-                        <b:loop values='data:post.labels' var='label'>
-                          <a class='fz-badge' expr:href='data:label.url' rel='tag'><data:label.name/></a>
-                        </b:loop>
-                      </div>
-                    </b:if>
-                  </div>
+                  <b:if cond='not data:view.isPage'>
+                    <div class='fz-post-meta'>
+                      <b:if cond='data:post.dateHeader'>
+                        <time expr:datetime='data:post.date.iso8601'><data:post.dateHeader/></time>
+                      <b:else/>
+                        <time expr:datetime='data:post.date.iso8601'><data:post.date/></time>
+                      </b:if>
+                      <b:if cond='data:post.labels'>
+                        <div style='display:flex;flex-wrap:wrap;gap:0.35rem;'>
+                          <b:loop values='data:post.labels' var='label'>
+                            <a class='fz-badge' expr:href='data:label.url' rel='tag'><data:label.name/></a>
+                          </b:loop>
+                        </div>
+                      </b:if>
+                    </div>
+                  </b:if>
 
                   <!-- Proper Heading Semantics: sole h1 on single item/page, h2 on feed -->
                   <b:if cond='data:view.isSingleItem'>
@@ -1048,32 +1123,249 @@
             </b:includable>
 
             <b:includable id='commentPicker' var='post'>
+              <b:if cond='data:post.showThreadedComments'>
+                <b:include data='post' name='threadedComments'/>
+              <b:else/>
+                <b:include data='post' name='comments'/>
+              </b:if>
+            </b:includable>
+
+            <b:includable id='comments' var='post'>
               <section aria-labelledby='comments-title' class='comments' id='comments'>
+                <a name='comments'/>
                 <h2 id='comments-title'>Kommentare &amp; Zusagen (<data:post.numberOfComments/>)</h2>
                 <b:if cond='data:post.comments'>
-                  <b:loop values='data:post.comments' var='comment'>
-                    <div class='comment-block' expr:id='data:comment.anchorName'>
-                      <div style='display:flex;justify-content:space-between;gap:0.5rem;font-size:0.8125rem;margin-bottom:0.25rem;'>
-                        <strong><data:comment.author/></strong>
-                        <span style='color:var(--fz-muted);'><data:comment.timestamp/></span>
-                      </div>
-                      <div><data:comment.body/></div>
-                    </div>
-                  </b:loop>
-                </b:if>
-                <b:if cond='data:post.allowNewComments'>
-                  <div style='margin-top:1rem;'>
-                    <iframe class='blogger-iframe-colorize blogger-comment-from-post' expr:src='data:post.commentFormIframeSrc' id='comment-editor' name='comment-editor' title='Kommentar schreiben'/>
+                  <div expr:id='data:widget.instanceId + "_comments-block-wrapper"'>
+                    <dl id='comments-block'>
+                      <b:loop values='data:post.comments' var='comment'>
+                        <div class='comment-block' expr:id='data:comment.anchorName'>
+                          <dt class='comment-header'>
+                            <b:if cond='data:blog.enabledCommentProfileImages'>
+                              <data:comment.authorAvatarImage/>
+                            </b:if>
+                            <strong>
+                              <b:if cond='data:comment.authorUrl'>
+                                <a expr:href='data:comment.authorUrl' rel='nofollow'><data:comment.author/></a>
+                              <b:else/>
+                                <data:comment.author/>
+                              </b:if>
+                            </strong>
+                            <span style='color:var(--fz-muted);font-size:0.8125rem;'><data:comment.timestamp/></span>
+                          </dt>
+                          <dd class='comment-body'>
+                            <data:comment.body/>
+                          </dd>
+                        </div>
+                      </b:loop>
+                    </dl>
                   </div>
                 </b:if>
+
+                <b:if cond='data:post.embedCommentForm'>
+                  <b:if cond='data:post.allowNewComments'>
+                    <b:include data='post' name='commentForm'/>
+                  <b:else/>
+                    <p style='color:var(--fz-muted);'><data:post.noNewCommentsText/></p>
+                  </b:if>
+                <b:elseif cond='data:post.allowComments'/>
+                  <a class='fz-comment-cta' expr:href='data:post.addCommentUrl' expr:onclick='data:post.addCommentOnclick'>Kommentar schreiben</a>
+                </b:if>
               </section>
+            </b:includable>
+
+            <b:includable id='threadedComments' var='post'>
+              <section aria-labelledby='comments-title' class='comments' id='comments'>
+                <a name='comments'/>
+                <h2 id='comments-title'>Kommentare &amp; Zusagen (<data:post.numberOfComments/>)</h2>
+                <div class='comments-content'>
+                  <b:if cond='data:post.embedCommentForm'>
+                    <b:include data='post' name='threadedCommentJs'/>
+                  </b:if>
+                  <div id='comment-holder'>
+                    <data:post.commentHtml/>
+                  </div>
+                </div>
+                <b:if cond='data:post.allowNewComments'>
+                  <b:include data='post' name='commentForm'/>
+                <b:else/>
+                  <p style='color:var(--fz-muted);'><data:post.noNewCommentsText/></p>
+                </b:if>
+              </section>
+            </b:includable>
+
+            <b:includable id='commentForm' var='post'>
+              <div class='comment-form' style='margin-top:1rem;'>
+                <a name='comment-form'/>
+                <h3 id='comment-post-message'>Kommentar / Zusage schreiben</h3>
+                <p style='font-size:0.875rem;color:var(--fz-muted);'><data:blogCommentMessage/></p>
+                <data:blogTeamBlogMessage/>
+                <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+                <iframe class='blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight' frameborder='0' id='comment-editor' name='comment-editor' src='' title='Kommentar schreiben' width='100%'/>
+                <data:post.cmtfpIframe/>
+                <script type='text/javascript'>
+                  BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+                </script>
+              </div>
+            </b:includable>
+
+            <b:includable id='threadedCommentJs' var='post'>
+              <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+              <script type='text/javascript'>
+                (function() {
+                  var items = <data:post.commentJso/>;
+                  var msgs = <data:post.commentMsgs/>;
+                  var config = <data:post.commentConfig/>;
+                //<![CDATA[
+                  var cursor = null;
+                  if (items && items.length > 0) {
+                    cursor = parseInt(items[items.length - 1].timestamp, 10) + 1;
+                  }
+                  var bodyFromEntry = function(entry) {
+                    var text = (entry && ((entry.content && entry.content.$t) || (entry.summary && entry.summary.$t))) || '';
+                    if (entry && entry.gd$extendedProperty) {
+                      for (var k in entry.gd$extendedProperty) {
+                        if (entry.gd$extendedProperty[k].name === 'blogger.contentRemoved') {
+                          return '<span class="deleted-comment">' + text + '</span>';
+                        }
+                      }
+                    }
+                    return text;
+                  };
+                  var parse = function(data) {
+                    cursor = null;
+                    var comments = [];
+                    if (data && data.feed && data.feed.entry) {
+                      for (var i = 0, entry; entry = data.feed.entry[i]; i++) {
+                        var comment = {};
+                        var id = /blog-(\d+).post-(\d+)/.exec(entry.id.$t);
+                        comment.id = id ? id[2] : null;
+                        comment.body = bodyFromEntry(entry);
+                        comment.timestamp = Date.parse(entry.published.$t) + '';
+                        if (entry.author && entry.author.constructor === Array && entry.author[0]) {
+                          var auth = entry.author[0];
+                          comment.author = {
+                            name: auth.name ? auth.name.$t : undefined,
+                            profileUrl: auth.uri ? auth.uri.$t : undefined,
+                            avatarUrl: auth.gd$image ? auth.gd$image.src : undefined
+                          };
+                        }
+                        if (entry.link) {
+                          if (entry.link[2]) { comment.link = comment.permalink = entry.link[2].href; }
+                          if (entry.link[3]) {
+                            var pid = /.*comments\/default\/(\d+)\?.*/.exec(entry.link[3].href);
+                            if (pid && pid[1]) { comment.parentId = pid[1]; }
+                          }
+                        }
+                        comment.deleteclass = 'item-control blog-admin';
+                        if (entry.gd$extendedProperty) {
+                          for (var k in entry.gd$extendedProperty) {
+                            if (entry.gd$extendedProperty[k].name === 'blogger.itemClass') {
+                              comment.deleteclass += ' ' + entry.gd$extendedProperty[k].value;
+                            } else if (entry.gd$extendedProperty[k].name === 'blogger.displayTime') {
+                              comment.displayTime = entry.gd$extendedProperty[k].value;
+                            }
+                          }
+                        }
+                        comments.push(comment);
+                      }
+                    }
+                    return comments;
+                  };
+                  var paginator = function(callback) {
+                    if (hasMore()) {
+                      var url = config.feed + '?alt=json&v=2&orderby=published&reverse=false&max-results=50';
+                      if (cursor) { url += '&published-min=' + new Date(cursor).toISOString(); }
+                      window.bloggercomments = function(data) {
+                        var parsed = parse(data);
+                        cursor = parsed.length < 50 ? null : parseInt(parsed[parsed.length - 1].timestamp, 10) + 1;
+                        callback(parsed);
+                        window.bloggercomments = null;
+                      };
+                      url += '&callback=bloggercomments';
+                      var script = document.createElement('script');
+                      script.type = 'text/javascript';
+                      script.src = url;
+                      document.getElementsByTagName('head')[0].appendChild(script);
+                    }
+                  };
+                  var hasMore = function() { return !!cursor; };
+                  var getMeta = function(key, comment) {
+                    if ('iswriter' === key) {
+                      return (!!comment.author && comment.author.name === config.authorName && comment.author.profileUrl === config.authorUrl) ? 'true' : '';
+                    } else if ('deletelink' === key) {
+                      return config.baseUri + '/comment/delete/' + config.blogId + '/' + comment.id;
+                    } else if ('deleteclass' === key) {
+                      return comment.deleteclass;
+                    }
+                    return '';
+                  };
+                  var replybox = null, replyUrlParts = null, replyParent;
+                  var onReply = function(commentId, domId) {
+                    if (replybox == null) {
+                      replybox = document.getElementById('comment-editor');
+                      if (replybox != null) {
+                        replybox.height = '250px';
+                        replybox.style.display = 'block';
+                        replyUrlParts = replybox.src.split('#');
+                      }
+                    }
+                    if (replybox && (commentId !== replyParent)) {
+                      replybox.src = '';
+                      document.getElementById(domId).insertBefore(replybox, null);
+                      replybox.src = replyUrlParts[0] + (commentId ? '&parentID=' + commentId : '') + '#' + replyUrlParts[1];
+                      replyParent = commentId;
+                    }
+                  };
+                  var hash = (window.location.hash || '#').substring(1);
+                  var startThread, targetComment;
+                  if (/^comment-form_/.test(hash)) { startThread = hash.substring('comment-form_'.length); }
+                  else if (/^c[0-9]+$/.test(hash)) { targetComment = hash.substring(1); }
+                  var provider = {
+                    'id': config.postId,
+                    'data': items,
+                    'loadNext': paginator,
+                    'hasMore': hasMore,
+                    'getMeta': getMeta,
+                    'onReply': onReply,
+                    'rendered': true,
+                    'initComment': targetComment,
+                    'initReplyThread': startThread,
+                    'config': { 'maxDepth': config.maxThreadDepth },
+                    'messages': msgs
+                  };
+                  var render = function() {
+                    if (window.goog && window.goog.comments) {
+                      var holder = document.getElementById('comment-holder');
+                      window.goog.comments.render(holder, provider);
+                    }
+                  };
+                  if (window.goog && window.goog.comments) {
+                    render();
+                  } else {
+                    window.goog = window.goog || {};
+                    window.goog.comments = window.goog.comments || {};
+                    window.goog.comments.loadQueue = window.goog.comments.loadQueue || [];
+                    window.goog.comments.loadQueue.push(render);
+                  }
+                })();
+                //]]>
+              </script>
             </b:includable>
           </b:widget>
         </b:section>
       </main>
 
-      <!-- Compact Sidebar -->
+      <!-- Compact Sidebar: Static Cards outside widget DB + Native Search / Label / Archive Widgets -->
       <aside aria-label='Seitenleiste' class='fz-sidebar'>
+        <div class='fz-card' style='margin-bottom:1rem;border-left:4px solid var(--fz-cta);'>
+          <h2 style='margin:0 0 0.65rem;font-size:1rem;font-weight:700;'>Neu bei Freediving Zurich?</h2>
+          <ol style='margin:0;padding-left:1.15rem;font-size:0.875rem;color:var(--fz-muted);display:grid;gap:0.45rem;'>
+            <li>Lies kurz die <a href='/p/rules-faq.html'>Sicherheitsregeln &amp; FAQ</a>.</li>
+            <li>Öffne ein Training und melde dich per Kommentar als Neuling an.</li>
+            <li>Bring Maske, Flossen &amp; Badesachen mit (1:1 Buddy-System).</li>
+          </ol>
+        </div>
+
         <b:section id='sidebar-section' showaddelement='yes'>
           <b:widget id='BlogSearch1' locked='false' title='Trainings durchsuchen' type='BlogSearch' version='2' visible='true'>
             <b:includable id='main'>
@@ -1082,17 +1374,6 @@
                 <input aria-label='Trainings durchsuchen' class='fz-input' expr:value='data:view.isSearch ? data:view.search.query : ""' name='q' placeholder='z.B. Oerlikon, Rümlang...' type='search' />
                 <button class='fz-btn-primary' type='submit'>Los</button>
               </form>
-            </b:includable>
-          </b:widget>
-
-          <b:widget id='HTML1' locked='false' title='Neu bei Freediving Zurich?' type='HTML' version='2' visible='true'>
-            <b:includable id='main'>
-              <h2><data:title/></h2>
-              <ol style='margin:0;padding-left:1.15rem;font-size:0.875rem;color:var(--fz-muted);display:grid;gap:0.45rem;'>
-                <li>Lies kurz die <a href='/p/rules-faq.html'>Sicherheitsregeln &amp; FAQ</a>.</li>
-                <li>Öffne ein Training und melde dich per Kommentar als Neuling an.</li>
-                <li>Bring Maske, Flossen &amp; Badesachen mit (1:1 Buddy-System).</li>
-              </ol>
             </b:includable>
           </b:widget>
 
@@ -1110,38 +1391,72 @@
           <b:widget id='BlogArchive1' locked='false' title='Archiv' type='BlogArchive' version='2' visible='true'>
             <b:includable id='main'>
               <h2><data:title/></h2>
-              <select aria-label='Archivjahr wählen' class='fz-input' onchange='if(this.value)window.location.href=this.value;'>
-                <option value=''>Archiv auswählen...</option>
-                <b:loop values='data:data' var='i'>
-                  <option expr:value='data:i.url'><data:i.name/> (<data:i.post-count/>)</option>
-                </b:loop>
-              </select>
+              <div class='fz-archive-list' expr:id='data:widget.instanceId + "_ArchiveList"'>
+                <b:if cond='data:style == "MENU"'>
+                  <select aria-label='Archivjahr wählen' class='fz-input' onchange='if(this.value)window.location.href=this.value;'>
+                    <option value=''>Archiv auswählen...</option>
+                    <b:loop values='data:data' var='i'>
+                      <option expr:value='data:i.url'><data:i.name/> (<data:i.post-count/>)</option>
+                    </b:loop>
+                  </select>
+                <b:elseif cond='data:style == "FLAT"'/>
+                  <ul class='flat'>
+                    <b:loop values='data:data' var='i'>
+                      <li class='archivedate'>
+                        <a expr:href='data:i.url'><data:i.name/></a> (<data:i.post-count/>)
+                      </li>
+                    </b:loop>
+                  </ul>
+                <b:else/>
+                  <b:include data='data' name='interval'/>
+                </b:if>
+              </div>
             </b:includable>
-          </b:widget>
-
-          <b:widget id='HTML2' locked='false' title='Wichtige Links' type='HTML' version='2' visible='true'>
-            <b:includable id='main'>
-              <h2><data:title/></h2>
-              <ul style='list-style:none;margin:0;padding:0;display:grid;gap:0.5rem;font-size:0.875rem;'>
-                <li><a href='/p/trainings.html'>Trainingsorte (Oerlikon, Rümlang, Herrliberg)</a></li>
-                <li><a href='/p/cmas.html'>CMAS Schweizer Rekorde ab 1.1.2019</a></li>
-                <li>
-                  <a aria-label='Instagram @freedivingzurich' class='fz-inline-ig' href='https://www.instagram.com/freedivingzurich/' rel='noopener noreferrer' target='_blank'>
-                    <svg aria-hidden='true' fill='none' height='16' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16'>
-                      <rect height='20' rx='5' ry='5' width='20' x='2' y='2' />
-                      <circle cx='12' cy='12' r='4' />
-                      <circle cx='17.5' cy='6.5' fill='currentColor' r='1' stroke='none' />
-                    </svg>
-                    <span>@freedivingzurich</span>
-                  </a>
-                </li>
-                <li style='padding-top:0.5rem;border-top:1px solid var(--fz-border-subtle);'>
-                  <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='font-size:0.8125rem;color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Neues Training posten</a>
-                </li>
-              </ul>
+            <b:includable id='interval' var='intervalData'>
+              <b:loop values='data:intervalData' var='interval'>
+                <details style='margin-bottom:0.35rem;'>
+                  <summary style='cursor:pointer;font-size:0.875rem;font-weight:600;padding:0.25rem 0;'>
+                    <a class='post-count-link' expr:href='data:interval.url'><data:interval.name/></a>
+                    <span class='post-count' dir='ltr' style='color:var(--fz-muted);font-weight:400;'> (<data:interval.post-count/>)</span>
+                  </summary>
+                  <div style='padding-left:0.75rem;'>
+                    <b:if cond='data:interval.data'>
+                      <b:include data='interval.data' name='interval'/>
+                    </b:if>
+                    <b:if cond='data:interval.posts'>
+                      <ul class='posts'>
+                        <b:loop values='data:interval.posts' var='post'>
+                          <li><a expr:href='data:post.url'><data:post.title/></a></li>
+                        </b:loop>
+                      </ul>
+                    </b:if>
+                  </div>
+                </details>
+              </b:loop>
             </b:includable>
           </b:widget>
         </b:section>
+
+        <div class='fz-card' style='margin-bottom:1rem;'>
+          <h2 style='margin:0 0 0.65rem;font-size:1rem;font-weight:700;'>Wichtige Links</h2>
+          <ul style='list-style:none;margin:0;padding:0;display:grid;gap:0.5rem;font-size:0.875rem;'>
+            <li><a href='/p/trainings.html'>Trainingsorte (Oerlikon, Rümlang, Herrliberg)</a></li>
+            <li><a href='/p/cmas.html'>CMAS Schweizer Rekorde ab 1.1.2019</a></li>
+            <li>
+              <a aria-label='Instagram @freedivingzurich' class='fz-inline-ig' href='https://www.instagram.com/freedivingzurich/' rel='noopener noreferrer' target='_blank'>
+                <svg aria-hidden='true' fill='none' height='16' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16'>
+                  <rect height='20' rx='5' ry='5' width='20' x='2' y='2' />
+                  <circle cx='12' cy='12' r='4' />
+                  <circle cx='17.5' cy='6.5' fill='currentColor' r='1' stroke='none' />
+                </svg>
+                <span>@freedivingzurich</span>
+              </a>
+            </li>
+            <li style='padding-top:0.5rem;border-top:1px solid var(--fz-border-subtle);'>
+              <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='font-size:0.8125rem;color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Neues Training posten</a>
+            </li>
+          </ul>
+        </div>
       </aside>
     </div>
   </div>
