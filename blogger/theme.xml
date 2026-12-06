@@ -666,18 +666,9 @@
       border-radius: 0.625rem;
     }
 
+    #Attribution1,
     .Attribution {
-      text-align: center;
-      font-size: 0.75rem;
-      color: var(--fz-muted);
-      margin-top: 1rem;
-    }
-
-    .Attribution svg {
-      width: 20px;
-      height: 20px;
-      vertical-align: middle;
-      fill: currentColor;
+      display: none !important;
     }
 
     .comments .comment-thread ol {
@@ -1484,6 +1475,11 @@
         <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Training posten</a>
       </div>
     </div>
+    <b:section id='attribution-section' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Attribution1' locked='false' title='' type='Attribution' version='2' visible='false'>
+        <b:includable id='main'/>
+      </b:widget>
+    </b:section>
   </footer>
 
   <script>
