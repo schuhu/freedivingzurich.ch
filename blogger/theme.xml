@@ -1034,8 +1034,8 @@
             <span class='fz-badge'>Einstieg &amp; Kurse</span>
             <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>AIDA / CMAS</span>
           </div>
-          <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Zertifizierte Instruktoren</h2>
-          <p style='margin:0 0 0.4rem;font-size:0.875rem;color:var(--fz-muted);'>Noch nie apnoe getaucht? Starte mit einem Grundkurs bei unseren Instruktoren.</p>
+          <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Zertifizierte Instruktor:innen</h2>
+          <p style='margin:0 0 0.4rem;font-size:0.875rem;color:var(--fz-muted);'>Noch nie Apnoe getaucht? Starte mit einem Grundkurs bei unseren Instruktor:innen.</p>
           <a href='/p/kurse.html' style='font-size:0.8125rem;font-weight:700;'>Kurse &amp; Team ansehen →</a>
         </div>
       </section>
