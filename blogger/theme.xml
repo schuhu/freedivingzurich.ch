@@ -1509,6 +1509,15 @@
           try { localStorage.setItem('fz-theme', next); } catch (err) {}
         });
       }
+
+      var times = document.querySelectorAll('.fz-post-meta time[datetime]');
+      for (var i = 0; i < times.length; i++) {
+        var iso = times[i].getAttribute('datetime') || '';
+        var m = iso.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+        if (m) {
+          times[i].textContent = 'Ver\u00f6ffentlicht am ' + m[3] + '.' + m[2] + '.' + m[1] + ' um ' + m[4] + ':' + m[5] + ' Uhr';
+        }
+      }
     })();
     //]]>
   </script>
