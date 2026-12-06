@@ -294,16 +294,6 @@
       color: var(--fz-cta-ink);
     }
 
-    .fz-post-btn-desktop {
-      display: none;
-    }
-
-    .fz-post-btn-mobile {
-      margin-top: 0.5rem;
-      width: 100%;
-      justify-content: center;
-    }
-
     .fz-feed-header {
       display: flex;
       flex-wrap: wrap;
@@ -393,14 +383,6 @@
       .fz-header-actions {
         order: 3;
         flex-shrink: 0;
-      }
-
-      .fz-post-btn-desktop {
-        display: inline-flex;
-      }
-
-      .fz-post-btn-mobile {
-        display: none;
       }
 
       #fz-menu-toggle {
@@ -1035,7 +1017,6 @@
       </b:section>
 
       <div class='fz-header-actions'>
-        <a class='fz-post-btn fz-post-btn-desktop' href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' target='_blank'>+ Training posten</a>
         <button aria-label='Farbschema wechseln' class='fz-icon-btn' id='fz-theme-toggle' type='button'>◐</button>
         <button aria-controls='fz-primary-nav' aria-expanded='false' class='fz-icon-btn' id='fz-menu-toggle' type='button'>
           <svg aria-hidden='true' fill='none' height='18' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24' width='18'>
@@ -1063,7 +1044,6 @@
             </b:includable>
           </b:widget>
         </b:section>
-        <a class='fz-post-btn fz-post-btn-mobile' href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' target='_blank'>+ Training posten</a>
       </nav>
     </div>
   </header>
