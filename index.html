@@ -138,6 +138,16 @@
       font-weight: 700;
     }
 
+    #fz-feed {
+      scroll-margin-top: 5.5rem;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
+    }
+
     /* Single semantic navigation tree adapting via @container */
     .fz-header {
       position: sticky;

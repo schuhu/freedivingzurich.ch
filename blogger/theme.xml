@@ -557,6 +557,16 @@
       align-items: start;
     }
 
+    #fz-feed {
+      scroll-margin-top: 5.5rem;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
+    }
+
     @media (min-width: 860px) {
       .fz-container {
         padding: 2rem 1.5rem 3.5rem;
@@ -1071,7 +1081,7 @@
   </b:if>
 
   <!-- Main Content & Compact Sidebar -->
-  <div class='fz-container' id='fz-feed'>
+  <div class='fz-container'>
     <b:if cond='data:view.isHomepage'>
       <section aria-label='Trainingsübersicht' class='fz-quick-grid'>
         <div class='fz-card'>
@@ -1107,7 +1117,7 @@
       </section>
     </b:if>
 
-    <div class='fz-content-grid'>
+    <div class='fz-content-grid' id='fz-feed'>
       <main id='main-content'>
         <b:if cond='data:view.isHomepage'>
           <div class='fz-feed-header'>
