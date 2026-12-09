@@ -1116,7 +1116,7 @@
           </p>
           <div class='fz-hero-actions'>
             <a class='fz-btn-primary' href='#fz-feed'>Nächste Trainings ansehen</a>
-            <a class='fz-btn-secondary' href='/p/rules-faq.html'>Erstes Mal dabei? Regeln &amp; FAQ</a>
+            <a class='fz-btn-secondary' href='/p/rules-faq.html'>Zum ersten Mal dabei?</a>
           </div>
         </div>
         <div class='fz-hero-emblem'>
@@ -1493,17 +1493,8 @@
         </b:section>
       </main>
 
-      <!-- Compact Sidebar: Static Cards outside widget DB + Native Search / Label / Archive Widgets -->
+      <!-- Compact Sidebar: Native Search / Archive Widgets -->
       <aside aria-label='Seitenleiste' class='fz-sidebar'>
-        <div class='fz-card' style='margin-bottom:1rem;border-left:4px solid var(--fz-cta);'>
-          <h2 style='margin:0 0 0.65rem;font-size:1rem;font-weight:700;'>Neu bei Freediving Zurich?</h2>
-          <ol style='margin:0;padding-left:1.15rem;font-size:0.875rem;color:var(--fz-muted);display:grid;gap:0.45rem;'>
-            <li>Lies kurz die <a href='/p/rules-faq.html'>Sicherheitsregeln &amp; FAQ</a>.</li>
-            <li>Öffne ein Training und melde dich per Kommentar als Neuling an.</li>
-            <li>Bring Maske, Flossen &amp; Badesachen mit (1:1 Buddy-System).</li>
-          </ol>
-        </div>
-
         <b:section id='sidebar-section' showaddelement='yes'>
           <b:widget id='BlogSearch1' locked='false' title='Trainings durchsuchen' type='BlogSearch' version='2' visible='true'>
             <b:includable id='main'>
