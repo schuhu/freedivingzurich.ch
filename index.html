@@ -289,6 +289,52 @@
       gap: 0.875rem;
     }
 
+    .fz-quick-grid .fz-card {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .fz-card-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background-color: #062d2e;
+      border-bottom: 1px solid var(--fz-border-subtle);
+    }
+
+    .fz-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .fz-card-media-brand {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background: radial-gradient(circle at 30% 25%, rgba(45, 212, 191, 0.22), transparent 60%), linear-gradient(135deg, #062d2e 0%, #0b4f4a 55%, #0f766e 100%);
+      color: #ffffff;
+    }
+
+    .fz-card-media-brand img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      filter: invert(1);
+    }
+
+    .fz-card-body {
+      padding: 1rem 1.25rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
     .fz-content-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -715,34 +761,50 @@
           <div class="fz-main-wrap space-y-6">
             <!-- 3 Quick Info Cards -->
             <section aria-label="Trainingsübersicht" class="fz-quick-grid">
-              <div class="fz-card p-4">
-                <div class="flex items-center justify-between gap-2 mb-1.5">
-                  <span class="fz-badge">Winter · Okt–Apr</span>
-                  <span class="text-xs font-semibold" style="color: var(--fz-muted);">Pool (STA / DYN)</span>
+              <div class="fz-card">
+                <div class="fz-card-media">
+                  <img src="assets/pool-training.jpg" alt="Apnoe-Pooltraining bei Freediving Zurich im 1:1 Buddy-System im Hallenbad" width="800" height="500" decoding="async" />
                 </div>
-                <h2 class="font-bold text-base mb-1" style="color: var(--fz-ink);">Hallenbad Oerlikon &amp; Rümlang</h2>
-                <p class="text-sm" style="color: var(--fz-muted);">Regelmässige Abend- &amp; Wochenend-Sessions mit gemeinsamen Sicherheitsbuddies.</p>
+                <div class="fz-card-body">
+                  <div class="flex items-center justify-between gap-2 mb-1.5">
+                    <span class="fz-badge">Winter · Okt–Apr</span>
+                    <span class="text-xs font-semibold" style="color: var(--fz-muted);">Pool (STA / DYN)</span>
+                  </div>
+                  <h2 class="font-bold text-base mb-1" style="color: var(--fz-ink);">Hallenbad Oerlikon &amp; Rümlang</h2>
+                  <p class="text-sm" style="color: var(--fz-muted);">Regelmässige Abend- &amp; Wochenend-Sessions mit gemeinsamen Sicherheitsbuddies.</p>
+                </div>
               </div>
 
-              <div class="fz-card p-4">
-                <div class="flex items-center justify-between gap-2 mb-1.5">
-                  <span class="fz-badge">Sommer · Mai–Okt</span>
-                  <span class="text-xs font-semibold" style="color: var(--fz-muted);">See (CWT / FIM)</span>
+              <div class="fz-card">
+                <div class="fz-card-media">
+                  <img src="assets/lake-zurich-training.jpg" alt="Freediving Tiefentraining und Duck Dive im Zürichsee bei Sonnenuntergang" width="800" height="500" decoding="async" />
                 </div>
-                <h2 class="font-bold text-base mb-1" style="color: var(--fz-ink);">Zürichsee Herrliberg</h2>
-                <p class="text-sm" style="color: var(--fz-muted);">Bojen- &amp; Tiefentraining beim Grossen Parkplatz. Lanyard und Buddy-Check Pflicht.</p>
+                <div class="fz-card-body">
+                  <div class="flex items-center justify-between gap-2 mb-1.5">
+                    <span class="fz-badge">Sommer · Mai–Okt</span>
+                    <span class="text-xs font-semibold" style="color: var(--fz-muted);">See (CWT / FIM)</span>
+                  </div>
+                  <h2 class="font-bold text-base mb-1" style="color: var(--fz-ink);">Zürichsee Herrliberg</h2>
+                  <p class="text-sm" style="color: var(--fz-muted);">Bojen- &amp; Tiefentraining beim Grossen Parkplatz. Lanyard und Buddy-Check Pflicht.</p>
+                </div>
               </div>
 
-              <div class="fz-card p-4">
-                <div class="flex items-center justify-between gap-2 mb-1.5">
-                  <span class="fz-badge">Offen für Einsteigende</span>
-                  <span class="text-xs font-semibold" style="color: var(--fz-muted);">Ohne Vorkenntnisse</span>
+              <div class="fz-card">
+                <div class="fz-card-media fz-card-media-brand">
+                  <img src="assets/logo-360.png" data-fz-logo alt="Freediving Zurich – Duck Dive Like a Pro" width="80" height="80" />
+                  <span style="font-size:0.75rem;font-weight:700;letter-spacing:0.03em;opacity:0.9;">Offene Community seit 2000</span>
                 </div>
-                <h2 class="font-bold text-base mb-1" style="color: var(--fz-ink);">Einfach ins Training einschreiben</h2>
-                <p class="text-sm mb-2" style="color: var(--fz-muted);">Noch nie Apnoe getaucht? Kein Problem — auch Anfänger:innen sind herzlich willkommen. Lies kurz die Regeln und melde dich per Kommentar direkt bei einem Training an.</p>
-                <div class="flex flex-wrap gap-3">
-                  <button type="button" data-goto="rules" class="text-xs font-bold bg-transparent border-0 p-0 cursor-pointer underline" style="color: var(--fz-brand-ink);">Regeln &amp; FAQ →</button>
-                  <button type="button" data-goto="courses" class="text-xs font-bold bg-transparent border-0 p-0 cursor-pointer underline" style="color: var(--fz-brand-ink);">Kurse &amp; Team →</button>
+                <div class="fz-card-body">
+                  <div class="flex items-center justify-between gap-2 mb-1.5">
+                    <span class="fz-badge">Offen für Einsteigende</span>
+                    <span class="text-xs font-semibold" style="color: var(--fz-muted);">Ohne Vorkenntnisse</span>
+                  </div>
+                  <h2 class="font-bold text-base mb-1" style="color: var(--fz-ink);">Einfach ins Training einschreiben</h2>
+                  <p class="text-sm mb-2" style="color: var(--fz-muted);">Noch nie Apnoe getaucht? Kein Problem — auch Anfänger:innen sind herzlich willkommen. Lies kurz die Regeln und melde dich per Kommentar direkt bei einem Training an.</p>
+                  <div class="flex flex-wrap gap-3">
+                    <button type="button" data-goto="rules" class="text-xs font-bold bg-transparent border-0 p-0 cursor-pointer underline" style="color: var(--fz-brand-ink);">Regeln &amp; FAQ →</button>
+                    <button type="button" data-goto="courses" class="text-xs font-bold bg-transparent border-0 p-0 cursor-pointer underline" style="color: var(--fz-brand-ink);">Kurse &amp; Team →</button>
+                  </div>
                 </div>
               </div>
             </section>
