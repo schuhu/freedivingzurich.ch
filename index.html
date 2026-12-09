@@ -37,32 +37,33 @@
       }
     }
 
-    /* Scoped Blogger Website Design Tokens (Light & Deep Water Dark - Harmonized with DJI_0056.JPG Lake Zurich Emerald-Teal) */
+    /* Scoped Blogger Website Design Tokens (Light Mode with Rich Lake Zurich Emerald-Teal Backdrop) */
     .fz-site {
-      --fz-bg: #f8fafc;
-      --fz-surface: rgba(255, 255, 255, 0.96);
-      --fz-surface-alt: #f1f5f9;
-      --fz-border: #cbd5e1;
-      --fz-border-subtle: #e2e8f0;
+      color-scheme: light;
+      --fz-bg: #12423d;
+      --fz-surface: rgba(255, 255, 255, 0.97);
+      --fz-surface-alt: #edf5f4;
+      --fz-border: #bdd4d1;
+      --fz-border-subtle: #d6e6e4;
       --fz-ink: #0f172a;
       --fz-muted: #475569;
       --fz-brand: #0b4f4a;
       --fz-brand-accent: #0f766e;
       --fz-brand-soft: #ccfbf1;
       --fz-brand-ink: #0f5f58;
-      --fz-cta: #d97706;
-      --fz-cta-hover: #b45309;
+      --fz-cta: #c25e00;
+      --fz-cta-hover: #9a4700;
       --fz-cta-ink: #ffffff;
-      --fz-badge-bg: #f0fdfa;
-      --fz-badge-border: #99f6e4;
-      --fz-badge-ink: #115e59;
+      --fz-badge-bg: #eefaf8;
+      --fz-badge-border: #99e2d8;
+      --fz-badge-ink: #0f5f58;
       --fz-focus: #0d9488;
-      --fz-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --fz-shadow: 0 4px 16px rgba(4, 28, 29, 0.22), 0 1px 3px rgba(4, 28, 29, 0.12);
 
       container-type: inline-size;
       container-name: fz-site;
       background-color: var(--fz-bg);
-      background-image: linear-gradient(rgba(248, 250, 252, 0.92), rgba(248, 250, 252, 0.94)), var(--fz-lake-bg);
+      background-image: linear-gradient(180deg, rgba(16, 66, 61, 0.78) 0%, rgba(12, 54, 50, 0.86) 100%), var(--fz-lake-bg);
       background-size: cover;
       background-position: center;
       background-attachment: fixed;
@@ -72,34 +73,6 @@
       font-size: 16px;
       line-height: 1.6;
       overflow-x: clip;
-    }
-
-    .fz-site.fz-dark {
-      --fz-bg: #061818;
-      --fz-surface: rgba(10, 32, 33, 0.93);
-      --fz-surface-alt: rgba(15, 45, 47, 0.93);
-      --fz-border: #1e4e50;
-      --fz-border-subtle: #143a3c;
-      --fz-ink: #f1f5f9;
-      --fz-muted: #94a3b8;
-      --fz-brand: #2dd4bf;
-      --fz-brand-accent: #14b8a6;
-      --fz-brand-soft: rgba(20, 184, 166, 0.16);
-      --fz-brand-ink: #5eead4;
-      --fz-cta: #f59e0b;
-      --fz-cta-hover: #fbbf24;
-      --fz-cta-ink: #061818;
-      --fz-badge-bg: rgba(45, 212, 191, 0.12);
-      --fz-badge-border: rgba(45, 212, 191, 0.35);
-      --fz-badge-ink: #5eead4;
-      --fz-focus: #2dd4bf;
-      --fz-shadow: 0 4px 16px rgba(2, 6, 23, 0.45);
-
-      background-image: linear-gradient(rgba(6, 24, 24, 0.82), rgba(6, 24, 24, 0.88)), var(--fz-lake-bg);
-    }
-
-    .fz-site.fz-dark .fz-logo-adaptive {
-      filter: invert(1);
     }
 
     .fz-hero-emblem {
@@ -526,10 +499,6 @@
       color: #ffffff;
     }
 
-    .fz-site.fz-dark .fz-pill[aria-pressed="true"] {
-      color: #081420;
-    }
-
     .fz-btn-primary {
       display: inline-flex;
       align-items: center;
@@ -653,16 +622,11 @@
         </div>
       </div>
 
-      <!-- Controls: Device & Theme -->
+      <!-- Controls: Device -->
       <div class="flex flex-wrap items-center gap-2">
         <div id="device-toggle-group" class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--background)] p-0.5" role="group" aria-label="Ansicht wählen">
           <button type="button" id="btn-device-desktop" class="px-3 py-1.5 rounded-md text-xs font-semibold transition-colors bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer" aria-pressed="true">Desktop</button>
           <button type="button" id="btn-device-mobile" class="px-3 py-1.5 rounded-md text-xs font-semibold transition-colors text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer" aria-pressed="false">Mobil (390px)</button>
-        </div>
-
-        <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--background)] p-0.5" role="group" aria-label="Farbschema wählen">
-          <button type="button" id="btn-theme-light" class="px-3 py-1.5 rounded-md text-xs font-semibold transition-colors bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer" aria-pressed="true">Hell (Klar)</button>
-          <button type="button" id="btn-theme-dark" class="px-3 py-1.5 rounded-md text-xs font-semibold transition-colors text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer" aria-pressed="false">Dunkel (Deep Water)</button>
         </div>
       </div>
     </div>
@@ -815,8 +779,8 @@
               <section aria-labelledby="feed-heading" class="min-w-0 space-y-4">
                 <div class="flex flex-wrap items-center justify-between gap-3">
                   <div>
-                    <h2 id="feed-heading" class="fz-section-h2" style="color: var(--fz-ink);">Nächste Trainings &amp; News</h2>
-                    <p class="text-sm" style="color: var(--fz-muted);">Klicke auf ein Training, um per Kommentar zuzusagen.</p>
+                    <h2 id="feed-heading" class="fz-section-h2 text-white" style="text-shadow: 0 1px 2px rgba(4, 24, 23, 0.35);">Nächste Trainings &amp; News</h2>
+                    <p class="text-sm text-teal-100">Klicke auf ein Training, um per Kommentar zuzusagen.</p>
                   </div>
                   <span id="fz-post-count" class="text-xs font-semibold px-2.5 py-1 rounded-md" style="background: var(--fz-surface-alt); color: var(--fz-muted);">5 Beiträge angezeigt</span>
                 </div>
@@ -1497,8 +1461,6 @@
       const mobileBezelTop = document.getElementById("mobile-bezel-top");
       const btnDesktop = document.getElementById("btn-device-desktop");
       const btnMobile = document.getElementById("btn-device-mobile");
-      const btnLight = document.getElementById("btn-theme-light");
-      const btnDark = document.getElementById("btn-theme-dark");
 
       const menuToggle = document.getElementById("fz-menu-toggle");
       const navPanel = document.getElementById("fz-primary-nav");
@@ -1519,19 +1481,6 @@
           ? "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
           : "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer";
         btnMobile.className = isMobile
-          ? "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
-          : "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer";
-      }
-
-      function setTheme(mode) {
-        const isDark = mode === "dark";
-        fzSite.classList.toggle("fz-dark", isDark);
-        btnLight.setAttribute("aria-pressed", String(!isDark));
-        btnDark.setAttribute("aria-pressed", String(isDark));
-        btnLight.className = !isDark
-          ? "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
-          : "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer";
-        btnDark.className = isDark
           ? "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer"
           : "px-3 py-1.5 rounded-md text-xs font-semibold transition-colors text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer";
       }
@@ -1622,11 +1571,9 @@
         });
       }
 
-      // Wire Device & Theme toggles
+      // Wire Device toggle
       btnDesktop.addEventListener("click", () => setDevice("desktop"));
       btnMobile.addEventListener("click", () => setDevice("mobile"));
-      btnLight.addEventListener("click", () => setTheme("light"));
-      btnDark.addEventListener("click", () => setTheme("dark"));
 
       // Wire View Tabs & Navigation buttons
       document.querySelectorAll("[data-view-tab]").forEach((btn) => {

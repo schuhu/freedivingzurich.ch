@@ -82,75 +82,28 @@
     */
 
     :root {
-      --fz-bg: #f8fafc;
-      --fz-surface: rgba(255, 255, 255, 0.96);
-      --fz-surface-alt: #f1f5f9;
-      --fz-border: #cbd5e1;
-      --fz-border-subtle: #e2e8f0;
+      color-scheme: light;
+      --fz-bg: #12423d;
+      --fz-surface: rgba(255, 255, 255, 0.97);
+      --fz-surface-alt: #edf5f4;
+      --fz-border: #bdd4d1;
+      --fz-border-subtle: #d6e6e4;
       --fz-ink: #0f172a;
       --fz-muted: #475569;
       --fz-brand: #0b4f4a;
       --fz-brand-accent: #0f766e;
       --fz-brand-soft: #ccfbf1;
       --fz-brand-ink: #0f5f58;
-      --fz-cta: #d97706;
-      --fz-cta-hover: #b45309;
+      --fz-cta: #c25e00;
+      --fz-cta-hover: #9a4700;
       --fz-cta-ink: #ffffff;
-      --fz-badge-bg: #f0fdfa;
-      --fz-badge-border: #99f6e4;
-      --fz-badge-ink: #115e59;
+      --fz-badge-bg: #eefaf8;
+      --fz-badge-border: #99e2d8;
+      --fz-badge-ink: #0f5f58;
       --fz-focus: #0d9488;
-      --fz-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --fz-shadow: 0 4px 16px rgba(4, 28, 29, 0.22), 0 1px 3px rgba(4, 28, 29, 0.12);
       --fz-lake-bg: url("https://1.bp.blogspot.com/-1i1y0K-bDBM/WwSSZsq4XZI/AAAAAAAABbg/dDLZaZ_VB4Y-g_O6cefPGJKqNhtj4NT6gCK4BGAYYCw/w1600/DJI_0056.JPG");
-      --fz-backdrop-overlay: linear-gradient(rgba(248, 250, 252, 0.92), rgba(248, 250, 252, 0.94));
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --fz-bg: #061818;
-        --fz-surface: rgba(10, 32, 33, 0.93);
-        --fz-surface-alt: rgba(15, 45, 47, 0.93);
-        --fz-border: #1e4e50;
-        --fz-border-subtle: #143a3c;
-        --fz-ink: #f1f5f9;
-        --fz-muted: #94a3b8;
-        --fz-brand: #2dd4bf;
-        --fz-brand-accent: #14b8a6;
-        --fz-brand-soft: rgba(20, 184, 166, 0.16);
-        --fz-brand-ink: #5eead4;
-        --fz-cta: #f59e0b;
-        --fz-cta-hover: #fbbf24;
-        --fz-cta-ink: #061818;
-        --fz-badge-bg: rgba(45, 212, 191, 0.12);
-        --fz-badge-border: rgba(45, 212, 191, 0.35);
-        --fz-badge-ink: #5eead4;
-        --fz-focus: #2dd4bf;
-        --fz-shadow: 0 4px 16px rgba(2, 6, 23, 0.45);
-        --fz-backdrop-overlay: linear-gradient(rgba(6, 24, 24, 0.84), rgba(6, 24, 24, 0.90));
-      }
-    }
-
-    :root[data-theme="dark"] {
-      --fz-bg: #061818;
-      --fz-surface: rgba(10, 32, 33, 0.93);
-      --fz-surface-alt: rgba(15, 45, 47, 0.93);
-      --fz-border: #1e4e50;
-      --fz-border-subtle: #143a3c;
-      --fz-ink: #f1f5f9;
-      --fz-muted: #94a3b8;
-      --fz-brand: #2dd4bf;
-      --fz-brand-accent: #14b8a6;
-      --fz-brand-soft: rgba(20, 184, 166, 0.16);
-      --fz-brand-ink: #5eead4;
-      --fz-cta: #f59e0b;
-      --fz-cta-hover: #fbbf24;
-      --fz-cta-ink: #061818;
-      --fz-badge-bg: rgba(45, 212, 191, 0.12);
-      --fz-badge-border: rgba(45, 212, 191, 0.35);
-      --fz-badge-ink: #5eead4;
-      --fz-focus: #2dd4bf;
-      --fz-shadow: 0 4px 16px rgba(2, 6, 23, 0.45);
-      --fz-backdrop-overlay: linear-gradient(rgba(6, 24, 24, 0.84), rgba(6, 24, 24, 0.90));
+      --fz-backdrop-overlay: linear-gradient(180deg, rgba(16, 66, 61, 0.78) 0%, rgba(12, 54, 50, 0.86) 100%);
     }
 
     *, *::before, *::after {
@@ -189,16 +142,6 @@
 
     a {
       color: var(--fz-brand-ink);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) .fz-logo-adaptive {
-        filter: invert(1);
-      }
-    }
-
-    :root[data-theme="dark"] .fz-logo-adaptive {
-      filter: invert(1);
     }
 
     /* Sticky Header & Single Semantic Navigation */
@@ -307,7 +250,8 @@
       margin: 0;
       font-size: 1.25rem;
       font-weight: 800;
-      color: var(--fz-ink);
+      color: #ffffff;
+      text-shadow: 0 1px 2px rgba(4, 24, 23, 0.35);
     }
 
     .fz-nav-panel {
@@ -381,8 +325,7 @@
       }
 
       .fz-header-actions {
-        order: 3;
-        flex-shrink: 0;
+        display: none;
       }
 
       #fz-menu-toggle {
@@ -1073,7 +1016,6 @@
       </b:section>
 
       <div class='fz-header-actions'>
-        <button aria-label='Farbschema wechseln' class='fz-icon-btn' id='fz-theme-toggle' type='button'>◐</button>
         <button aria-controls='fz-primary-nav' aria-expanded='false' class='fz-icon-btn' id='fz-menu-toggle' type='button'>
           <svg aria-hidden='true' fill='none' height='18' stroke='currentColor' stroke-linecap='round' stroke-width='2.2' viewBox='0 0 24 24' width='18'>
             <line x1='3' x2='21' y1='6' y2='6' />
@@ -1604,22 +1546,6 @@
             menuBtn.setAttribute('aria-expanded', 'false');
             menuBtn.focus();
           }
-        });
-      }
-
-      var themeBtn = document.getElementById('fz-theme-toggle');
-      var saved = null;
-      try { saved = localStorage.getItem('fz-theme'); } catch (err) {}
-      if (saved === 'dark' || saved === 'light') {
-        document.documentElement.setAttribute('data-theme', saved);
-      }
-      if (themeBtn) {
-        themeBtn.addEventListener('click', function () {
-          var cur = document.documentElement.getAttribute('data-theme');
-          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var next = (cur === 'dark' || (!cur && prefersDark)) ? 'light' : 'dark';
-          document.documentElement.setAttribute('data-theme', next);
-          try { localStorage.setItem('fz-theme', next); } catch (err) {}
         });
       }
 
