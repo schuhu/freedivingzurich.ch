@@ -1074,7 +1074,7 @@
       <section aria-label='Trainingsübersicht' class='fz-quick-grid'>
         <div class='fz-card'>
           <div class='fz-card-media'>
-            <img alt='Apnoe-Pooltraining bei Freediving Zurich im 1:1 Buddy-System im Hallenbad' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/pool-training.jpg' width='800' />
+            <img alt='Apnoe-Pooltraining bei Freediving Zurich im 1:1 Buddy-System im Hallenbad' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/pool-training.jpg?v=2' width='800' />
           </div>
           <div class='fz-card-body'>
             <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
