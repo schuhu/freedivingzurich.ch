@@ -83,7 +83,7 @@
 
     :root {
       color-scheme: light;
-      --fz-bg: #12423d;
+      --fz-bg: #1c5b54;
       --fz-surface: rgba(255, 255, 255, 0.97);
       --fz-surface-alt: #edf5f4;
       --fz-border: #bdd4d1;
@@ -94,16 +94,16 @@
       --fz-brand-accent: #0f766e;
       --fz-brand-soft: #ccfbf1;
       --fz-brand-ink: #0f5f58;
-      --fz-cta: #34d399;
-      --fz-cta-hover: #10b981;
-      --fz-cta-ink: #052e2b;
+      --fz-cta: #c25e00;
+      --fz-cta-hover: #9a4700;
+      --fz-cta-ink: #ffffff;
       --fz-badge-bg: #eefaf8;
       --fz-badge-border: #99e2d8;
       --fz-badge-ink: #0f5f58;
       --fz-focus: #0d9488;
       --fz-shadow: 0 4px 16px rgba(4, 28, 29, 0.22), 0 1px 3px rgba(4, 28, 29, 0.12);
       --fz-lake-bg: url("https://1.bp.blogspot.com/-1i1y0K-bDBM/WwSSZsq4XZI/AAAAAAAABbg/dDLZaZ_VB4Y-g_O6cefPGJKqNhtj4NT6gCK4BGAYYCw/w1600/DJI_0056.JPG");
-      --fz-backdrop-overlay: linear-gradient(180deg, rgba(16, 66, 61, 0.78) 0%, rgba(12, 54, 50, 0.86) 100%);
+      --fz-backdrop-overlay: linear-gradient(180deg, rgba(28, 91, 84, 0.62) 0%, rgba(20, 74, 68, 0.72) 100%);
     }
 
     *, *::before, *::after {
