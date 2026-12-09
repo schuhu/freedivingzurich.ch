@@ -1037,7 +1037,7 @@
             <b:includable id='main'>
               <ul>
                 <b:loop values='data:links' var='link'>
-                  <b:if cond='data:link.isCurrentPage'>
+                  <b:if cond='data:link.isCurrentPage or data:view.url.canonical == data:link.href'>
                     <li class='selected'><a aria-current='page' expr:href='data:link.href'><data:link.title/></a></li>
                   <b:else/>
                     <li><a expr:href='data:link.href'><data:link.title/></a></li>
@@ -1552,6 +1552,22 @@
             menuBtn.focus();
           }
         });
+      }
+
+      if (!document.querySelector('#PageList1 li.selected')) {
+        var curPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
+        var navLinks = document.querySelectorAll('#PageList1 a[href]');
+        for (var j = 0; j < navLinks.length; j++) {
+          try {
+            var linkPath = (new URL(navLinks[j].href, window.location.href).pathname || '/').replace(/\/+$/, '') || '/';
+            if (linkPath === curPath) {
+              var parentLi = navLinks[j].parentElement;
+              if (parentLi && parentLi.tagName === 'LI') parentLi.classList.add('selected');
+              navLinks[j].setAttribute('aria-current', 'page');
+              break;
+            }
+          } catch (err) {}
+        }
       }
 
       var times = document.querySelectorAll('.fz-post-meta time[datetime]');
