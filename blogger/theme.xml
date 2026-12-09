@@ -94,9 +94,10 @@
       --fz-brand-accent: #0f766e;
       --fz-brand-soft: #ccfbf1;
       --fz-brand-ink: #0f5f58;
-      --fz-cta: #c25e00;
-      --fz-cta-hover: #9a4700;
-      --fz-cta-ink: #ffffff;
+      --fz-cta: #eefaf8;
+      --fz-cta-hover: #ccfbf1;
+      --fz-cta-ink: #0f5f58;
+      --fz-cta-border: #99e2d8;
       --fz-badge-bg: #eefaf8;
       --fz-badge-border: #99e2d8;
       --fz-badge-ink: #0f5f58;
@@ -226,6 +227,7 @@
       border-radius: 0.5rem;
       background-color: var(--fz-cta);
       color: var(--fz-cta-ink);
+      border: 1.5px solid var(--fz-cta-border);
       font-weight: 700;
       font-size: 0.8125rem;
       text-decoration: none;
@@ -235,6 +237,7 @@
     .fz-post-btn:hover {
       background-color: var(--fz-cta-hover);
       color: var(--fz-cta-ink);
+      border-color: #5eead4;
     }
 
     .fz-feed-header {
@@ -450,12 +453,14 @@
       font-weight: 700;
       font-size: 0.9375rem;
       text-decoration: none;
-      border: 0;
+      border: 1.5px solid var(--fz-cta-border);
       cursor: pointer;
     }
 
     .fz-btn-primary:hover {
       background-color: var(--fz-cta-hover);
+      color: var(--fz-cta-ink);
+      border-color: #5eead4;
     }
 
     .fz-btn-secondary {
