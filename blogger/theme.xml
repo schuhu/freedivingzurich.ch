@@ -973,6 +973,12 @@
       color: var(--fz-muted);
     }
 
+    @media (min-width: 860px) {
+      .fz-footer-inner {
+        padding: 1.5rem calc(1.5rem + 320px + 2rem) 1.5rem 1.5rem;
+      }
+    }
+
     .fz-footer-brand {
       display: flex;
       align-items: center;
