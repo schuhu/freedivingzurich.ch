@@ -1505,12 +1505,15 @@
     </div>
   </div>
 
-  <!-- Clean Footer with Official Logo, Instagram Icon & Subtle New Post Link -->
+  <!-- Clean Footer with Official Logo, Claim & Instagram Link -->
   <footer class='fz-footer'>
     <div class='fz-footer-inner'>
       <div class='fz-footer-brand'>
         <img alt='Freediving Zurich Logo' class='fz-logo-adaptive' height='32' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='32' />
-        <span><strong style='color:var(--fz-ink);'>Freediving Zurich</strong> · Duck Dive Like a Pro ·</span>
+        <span><strong style='color:var(--fz-ink);'>Freediving Zurich</strong> · Duck Dive Like a Pro</span>
+      </div>
+
+      <div class='fz-footer-links'>
         <a aria-label='Instagram @freedivingzurich' class='fz-inline-ig' href='https://www.instagram.com/freedivingzurich/' rel='noopener noreferrer' target='_blank'>
           <svg aria-hidden='true' fill='none' height='15' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='15'>
             <rect height='20' rx='5' ry='5' width='20' x='2' y='2' />
@@ -1519,13 +1522,6 @@
           </svg>
           <span>@freedivingzurich</span>
         </a>
-      </div>
-
-      <div class='fz-footer-links'>
-        <a href='/p/rules-faq.html'>Regeln &amp; Sicherheit</a>
-        <a href='/p/kurse.html'>Kontakt &amp; Kurse</a>
-        <a href='/p/about.html'>Über uns</a>
-        <a href='https://www.blogger.com/blog/posts/483196523264327152' rel='nofollow noopener noreferrer' style='color:var(--fz-muted);text-decoration:none;' target='_blank'>+ Training posten</a>
       </div>
     </div>
     <b:section id='attribution-section' maxwidgets='1' showaddelement='no'>
