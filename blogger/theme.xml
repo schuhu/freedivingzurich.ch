@@ -493,16 +493,20 @@
 
     .fz-quick-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 1rem;
       margin-bottom: 1.75rem;
     }
 
     .fz-content-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 1.75rem;
       align-items: start;
+    }
+
+    .fz-content-grid > * {
+      min-width: 0;
     }
 
     #fz-feed {
