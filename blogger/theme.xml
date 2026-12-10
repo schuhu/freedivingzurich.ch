@@ -92,7 +92,7 @@
       --fz-muted: #475569;
       --fz-brand: #0b4f4a;
       --fz-brand-accent: #0f766e;
-      --fz-brand-soft: #A9ECD9;
+      --fz-brand-soft: #eefaf8;
       --fz-brand-ink: #0f5f58;
       --fz-cta: #eefaf8;
       --fz-cta-hover: #ccfbf1;
@@ -298,7 +298,7 @@
     .fz-nav-panel li.selected a,
     .fz-nav-panel li a[aria-current="page"] {
       color: var(--fz-brand-ink);
-      background-color: var(--fz-brand-soft);
+      background-color: var(--fz-badge-bg);
       font-weight: 700;
       box-shadow: inset 3px 0 0 var(--fz-brand-accent);
     }
