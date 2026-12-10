@@ -92,7 +92,7 @@
       --fz-muted: #475569;
       --fz-brand: #0b4f4a;
       --fz-brand-accent: #0f766e;
-      --fz-brand-soft: #ccfbf1;
+      --fz-brand-soft: #A9ECD9;
       --fz-brand-ink: #0f5f58;
       --fz-cta: #eefaf8;
       --fz-cta-hover: #ccfbf1;
