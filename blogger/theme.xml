@@ -411,31 +411,9 @@
       gap: 0.75rem;
     }
 
-    .fz-hero-emblem {
-      display: none;
-      padding: 0.75rem;
-      border-radius: 9999px;
-      background: rgba(4, 28, 29, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      backdrop-filter: blur(6px);
-      flex-shrink: 0;
-    }
-
-    .fz-hero-emblem img {
-      width: 96px;
-      height: 96px;
-      object-fit: contain;
-      filter: invert(1);
-      display: block;
-    }
-
     @media (min-width: 820px) {
       .fz-hero-inner {
         padding: 3.25rem 1.5rem;
-      }
-
-      .fz-hero-emblem {
-        display: flex;
       }
     }
 
@@ -1076,9 +1054,6 @@
             <a class='fz-btn-primary' href='#fz-feed'>Nächste Trainings ansehen</a>
             <a class='fz-btn-secondary' href='/p/rules-faq.html'>Zum ersten Mal dabei?</a>
           </div>
-        </div>
-        <div class='fz-hero-emblem'>
-          <img alt='Freediving Zurich – Duck Dive Like a Pro' height='96' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='96' />
         </div>
       </div>
     </section>
