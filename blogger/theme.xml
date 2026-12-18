@@ -363,15 +363,15 @@
       background-color: #062d2e;
       background-image:
         linear-gradient(115deg, rgba(4, 28, 29, 0.86) 0%, rgba(6, 45, 46, 0.68) 60%, rgba(6, 45, 46, 0.44) 100%),
-        url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg");
+        url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO-KokhOJVWn-GrxRMfdzt75mhMKCftDfoMnV63p8sPledQMyKMTabsMDwQtefnQ9irunyEWIAEarsnSmPfGEU-1LAHsCxtulzSSrYyE71VRSd5oHdW4gL1-KycE3txULeJUQa94hSEY87IPE4BdcoaP8rydbzmtWaa3qxz_Nv5G44qYYvM4P8n5UWtYXh/w1600/lake-zurich-bg.jpg");
       background-image:
         linear-gradient(115deg, rgba(4, 28, 29, 0.86) 0%, rgba(6, 45, 46, 0.68) 60%, rgba(6, 45, 46, 0.44) 100%),
         image-set(
-          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600-rw/lake-zurich-bg.jpg") type("image/webp") 1x,
-          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg") type("image/jpeg") 1x
+          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO-KokhOJVWn-GrxRMfdzt75mhMKCftDfoMnV63p8sPledQMyKMTabsMDwQtefnQ9irunyEWIAEarsnSmPfGEU-1LAHsCxtulzSSrYyE71VRSd5oHdW4gL1-KycE3txULeJUQa94hSEY87IPE4BdcoaP8rydbzmtWaa3qxz_Nv5G44qYYvM4P8n5UWtYXh/w1200-rw/lake-zurich-bg.jpg") type("image/webp") 1x,
+          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO-KokhOJVWn-GrxRMfdzt75mhMKCftDfoMnV63p8sPledQMyKMTabsMDwQtefnQ9irunyEWIAEarsnSmPfGEU-1LAHsCxtulzSSrYyE71VRSd5oHdW4gL1-KycE3txULeJUQa94hSEY87IPE4BdcoaP8rydbzmtWaa3qxz_Nv5G44qYYvM4P8n5UWtYXh/w1600/lake-zurich-bg.jpg") type("image/jpeg") 2x
         );
       background-size: cover;
-      background-position: 62% 55%;
+      background-position: 76% 48%;
       border-bottom: 1px solid rgba(255, 255, 255, 0.22);
       color: #ffffff;
     }
@@ -379,15 +379,15 @@
     @media (min-width: 680px) {
       .fz-hero {
         background-image:
-          linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.70) 46%, rgba(6, 45, 46, 0.18) 70%, rgba(6, 45, 46, 0.08) 100%),
-          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg");
+          linear-gradient(100deg, rgba(4, 28, 29, 0.86) 0%, rgba(5, 38, 39, 0.72) 38%, rgba(6, 45, 46, 0.42) 50%, rgba(6, 45, 46, 0.10) 62%, rgba(6, 45, 46, 0.03) 100%),
+          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO-KokhOJVWn-GrxRMfdzt75mhMKCftDfoMnV63p8sPledQMyKMTabsMDwQtefnQ9irunyEWIAEarsnSmPfGEU-1LAHsCxtulzSSrYyE71VRSd5oHdW4gL1-KycE3txULeJUQa94hSEY87IPE4BdcoaP8rydbzmtWaa3qxz_Nv5G44qYYvM4P8n5UWtYXh/s0/lake-zurich-bg.jpg");
         background-image:
-          linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.70) 46%, rgba(6, 45, 46, 0.18) 70%, rgba(6, 45, 46, 0.08) 100%),
+          linear-gradient(100deg, rgba(4, 28, 29, 0.86) 0%, rgba(5, 38, 39, 0.72) 38%, rgba(6, 45, 46, 0.42) 50%, rgba(6, 45, 46, 0.10) 62%, rgba(6, 45, 46, 0.03) 100%),
           image-set(
-            url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600-rw/lake-zurich-bg.jpg") type("image/webp") 1x,
-            url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg") type("image/jpeg") 1x
+            url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO-KokhOJVWn-GrxRMfdzt75mhMKCftDfoMnV63p8sPledQMyKMTabsMDwQtefnQ9irunyEWIAEarsnSmPfGEU-1LAHsCxtulzSSrYyE71VRSd5oHdW4gL1-KycE3txULeJUQa94hSEY87IPE4BdcoaP8rydbzmtWaa3qxz_Nv5G44qYYvM4P8n5UWtYXh/w1600/lake-zurich-bg.jpg") type("image/jpeg") 1x,
+            url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO-KokhOJVWn-GrxRMfdzt75mhMKCftDfoMnV63p8sPledQMyKMTabsMDwQtefnQ9irunyEWIAEarsnSmPfGEU-1LAHsCxtulzSSrYyE71VRSd5oHdW4gL1-KycE3txULeJUQa94hSEY87IPE4BdcoaP8rydbzmtWaa3qxz_Nv5G44qYYvM4P8n5UWtYXh/s0/lake-zurich-bg.jpg") type("image/jpeg") 2x
           );
-        background-position: 62% 57%;
+        background-position: center 48%;
       }
     }
 
