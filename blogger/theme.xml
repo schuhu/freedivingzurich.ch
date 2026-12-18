@@ -364,6 +364,7 @@
       background-image: linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.58) 55%, rgba(6, 45, 46, 0.25) 100%), var(--fz-lake-bg);
       background-size: cover;
       background-position: center 52%;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
       color: #ffffff;
     }
 
@@ -381,12 +382,12 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.25rem 0.75rem;
+      padding: 0.28rem 0.85rem;
       border-radius: 9999px;
-      font-size: 0.75rem;
+      font-size: 0.8125rem;
       font-weight: 600;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(6, 45, 46, 0.48);
+      border: 1px solid rgba(255, 255, 255, 0.42);
       margin-bottom: 0.75rem;
     }
 
@@ -400,9 +401,10 @@
 
     .fz-hero p {
       margin: 0 0 1.5rem;
-      max-width: 40rem;
+      max-width: 34rem;
       font-size: 1.05rem;
-      color: #ccfbf1;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.92);
     }
 
     .fz-hero-actions {
@@ -512,17 +514,37 @@
       }
     }
 
-    .fz-quick-grid .fz-card {
+    .fz-sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
       padding: 0;
+      margin: -1px;
       overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .fz-quick-grid .fz-card {
+      position: relative;
+      padding: 0;
+      overflow: clip;
       display: flex;
       flex-direction: column;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .fz-quick-grid .fz-card {
+        transition: transform 0.18s ease, border-color 0.18s ease;
+      }
     }
 
     .fz-card-media {
       position: relative;
       aspect-ratio: 16 / 10;
-      overflow: hidden;
+      overflow: clip;
       background-color: #062d2e;
       border-bottom: 1px solid var(--fz-border-subtle);
     }
@@ -536,26 +558,86 @@
 
     .fz-card-media-brand {
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
-      background: radial-gradient(circle at 30% 25%, rgba(45, 212, 191, 0.22), transparent 60%), linear-gradient(135deg, #062d2e 0%, #0b4f4a 55%, #0f766e 100%);
+      background: linear-gradient(160deg, #136a54 0%, #0d5444 100%);
       color: #ffffff;
     }
 
     .fz-card-media-brand img {
-      width: 80px;
-      height: 80px;
+      width: auto;
+      height: 74%;
+      max-height: 152px;
       object-fit: contain;
       filter: invert(1);
     }
 
     .fz-card-body {
-      padding: 1rem 1.25rem 1.25rem;
+      padding: 1.1rem 1.25rem 1.25rem;
       display: flex;
       flex-direction: column;
+      align-items: flex-start;
       flex: 1;
+    }
+
+    .fz-card-body .fz-badge {
+      border-radius: 9999px;
+      padding: 0.22rem 0.72rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .fz-card-title {
+      margin: 0 0 0.5rem;
+      font-size: 1.15rem;
+      line-height: 1.28;
+      font-weight: 800;
+      color: var(--fz-ink);
+    }
+
+    .fz-card-text {
+      margin: 0 0 1.1rem;
+      font-size: 0.9375rem;
+      line-height: 1.55;
+      color: var(--fz-muted);
+    }
+
+    .fz-card-cta {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: #0d3b36;
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .fz-card-cta::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+
+    .fz-card-cta:hover {
+      color: var(--fz-brand-accent);
+    }
+
+    @supports selector(:has(*)) {
+      .fz-card-cta:focus-visible {
+        outline: none;
+      }
+
+      .fz-quick-grid .fz-card:has(.fz-card-cta:focus-visible) {
+        outline: 3px solid #99e2d8;
+        outline-offset: 2px;
+      }
+
+      .fz-quick-grid .fz-card:has(.fz-card-cta:hover) {
+        transform: translateY(-2px);
+        border-color: #99e2d8;
+      }
     }
 
     .fz-card {
@@ -1002,7 +1084,7 @@
               <img alt='Freediving Zurich – Duck Dive Like a Pro' class='fz-brand-logo fz-logo-adaptive' height='44' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='44' />
               <div>
                 <div class='fz-brand-title'><data:title/></div>
-                <div class='fz-brand-sub'>Apnoe · Pool &amp; Zürichsee</div>
+                <div class='fz-brand-sub'>Training im See und im Pool</div>
               </div>
             </a>
           </b:includable>
@@ -1045,14 +1127,13 @@
     <section class='fz-hero'>
       <div class='fz-hero-inner'>
         <div>
-          <div class='fz-hero-badge'>Offene Apnoe-Community seit 2000 · Zürich &amp; Zürichsee</div>
+          <div class='fz-hero-badge'>Community seit 2000 aktiv</div>
           <h1>Freediving Zurich</h1>
           <p>
-            Wir teilen die Freude am Freitauchen und trainieren als nicht-kommerzielle Gruppe gemeinsam im Pool und im Zürichsee. Manche entdecken Apnoe gerade erst, andere halten Schweizer Rekorde und sogar Weltrekorde.
+            Wir trainieren und tauschen uns gemeinsam im Pool und im Zürichsee aus – mit Freude am Freitauchen, Respekt für die Sicherheit und einer offenen Community.
           </p>
           <div class='fz-hero-actions'>
             <a class='fz-btn-primary' href='#fz-feed'>Nächste Trainings ansehen</a>
-            <a class='fz-btn-secondary' href='/p/rules-faq.html'>Zum ersten Mal dabei?</a>
           </div>
         </div>
       </div>
@@ -1063,52 +1144,41 @@
   <div class='fz-container'>
     <b:if cond='data:view.isHomepage'>
       <section aria-label='Trainingsübersicht' class='fz-quick-grid'>
-        <div class='fz-card'>
+        <article class='fz-card'>
           <div class='fz-card-media'>
-            <img alt='Apnoe-Pooltraining bei Freediving Zurich im 1:1 Buddy-System im Hallenbad' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/pool-training.jpg?v=2' width='800' />
+            <img alt='Apnoe-Pooltraining bei Freediving Zurich im Hallenbad Oerlikon' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/pool-training.jpg?v=2' width='800' />
           </div>
           <div class='fz-card-body'>
-            <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
-              <span class='fz-badge'>Winter · Okt–Apr</span>
-              <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>Pool (STA / DYN)</span>
-            </div>
-            <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Hallenbad Oerlikon &amp; Rümlang</h2>
-            <p style='margin:0;font-size:0.875rem;color:var(--fz-muted);'>Regelmässige Abend- &amp; Wochenend-Sessions mit gemeinsamen Sicherheitsbuddies.</p>
+            <span class='fz-badge'>Freitag Abend</span>
+            <h2 class='fz-card-title'>Training im Hallenbad Oerlikon</h2>
+            <p class='fz-card-text'>Regelmässiges Apnoe-Training im Pool – für Atemtechnik, Statik, Dynamik und entspanntes Training in der Gruppe.</p>
+            <a class='fz-card-cta' href='/p/pool-training.html'>Zum Pooltraining <span aria-hidden='true'>→</span></a>
           </div>
-        </div>
+        </article>
 
-        <div class='fz-card'>
+        <article class='fz-card'>
           <div class='fz-card-media'>
-            <img alt='Freediving Tiefentraining und Duck Dive im Zürichsee bei Sonnenuntergang' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/lake-zurich-training.jpg' width='800' />
+            <img alt='Freediving Training und Duck Dive im Zürichsee bei Sonnenuntergang' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/lake-zurich-training.jpg' width='800' />
           </div>
           <div class='fz-card-body'>
-            <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
-              <span class='fz-badge'>Sommer · Mai–Okt</span>
-              <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>See (CWT / FIM)</span>
-            </div>
-            <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Zürichsee Herrliberg</h2>
-            <p style='margin:0;font-size:0.875rem;color:var(--fz-muted);'>Bojen- &amp; Tiefentraining beim Grossen Parkplatz. Lanyard und Buddy-Check Pflicht.</p>
+            <span class='fz-badge'>Dienstag Abend und Sonntag Morgen</span>
+            <h2 class='fz-card-title'>Training im See</h2>
+            <p class='fz-card-text'>Regelmässiges Training im Zürichsee in Herrliberg, Grosser Parkplatz. Fokus auf Spass, Technik und Tiefe.</p>
+            <a class='fz-card-cta' href='/p/see-training.html'>Zum Seetraining <span aria-hidden='true'>→</span></a>
           </div>
-        </div>
+        </article>
 
-        <div class='fz-card'>
+        <article class='fz-card'>
           <div class='fz-card-media fz-card-media-brand'>
-            <img alt='Freediving Zurich – Duck Dive Like a Pro' height='80' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='80' />
-            <span style='font-size:0.75rem;font-weight:700;letter-spacing:0.03em;opacity:0.9;'>Offene Community seit 2000</span>
+            <img alt='Freediving Zurich – Duck Dive Like a Pro' height='152' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiliXWVyQY6KsGc38dpNLRroLmmgsuPEbxH_QocrBhW6K1AAFfniiYMiponQtkNOJAxXVekxPxWzsrrUezp2-n-jJBSlusToHfp18G2zPBYM_pcMDVlST_3wOi7304E99389dhVT0PUoIavtUVNLxv1VMuFdJD97zx1rBvQJh53Q6IhOco12cJ-Zw9sI0_A/s512/FZ_Logo_Back_2000px.png' width='152' />
           </div>
           <div class='fz-card-body'>
-            <div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;'>
-              <span class='fz-badge'>Offen für Einsteigende</span>
-              <span style='font-size:0.75rem;color:var(--fz-muted);font-weight:600;'>Ohne Vorkenntnisse</span>
-            </div>
-            <h2 style='margin:0 0 0.35rem;font-size:1.05rem;'>Einfach ins Training einschreiben</h2>
-            <p style='margin:0 0 0.45rem;font-size:0.875rem;color:var(--fz-muted);'>Noch nie Apnoe getaucht? Kein Problem — auch Anfänger:innen sind herzlich willkommen. Lies kurz die Regeln und melde dich per Kommentar direkt bei einem Training an.</p>
-            <div style='display:flex;gap:0.85rem;flex-wrap:wrap;font-size:0.8125rem;font-weight:700;'>
-              <a href='/p/rules-faq.html'>Regeln &amp; FAQ →</a>
-              <a href='/p/kurse.html'>Kurse &amp; Team →</a>
-            </div>
+            <span class='fz-badge'>Jederzeit</span>
+            <h2 class='fz-card-title'>Zum ersten Mal dabei?</h2>
+            <p class='fz-card-text'>Du möchtest Freitauchen in der Schweiz ausprobieren? Kein Problem, melde Dich einfach entweder via Training oder via Kontakt bei uns.</p>
+            <a class='fz-card-cta' href='/p/zum-ersten-mal-dabei.html'>Mehr erfahren<span class='fz-sr-only'>: Zum ersten Mal dabei?</span> <span aria-hidden='true'>→</span></a>
           </div>
-        </div>
+        </article>
       </section>
     </b:if>
 
