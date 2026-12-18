@@ -9,9 +9,11 @@ Repository for the redesigned, mobile-friendly, and SEO-optimized **Freediving Z
 ├── assets/
 │   ├── FZ_Logo_Back_2000px.png # Official club logo ("Duck Dive Like a Pro", 2000x2000 transparent PNG)
 │   ├── logo-360.png            # Optimized 360x360 header & favicon logo
+│   ├── lake-zurich-bg.{avif,webp,jpg} # Lake Zurich rainbow & monofin duck dive background
 │   ├── lake-zurich-hero.jpg    # Optimized aerial Lake Zurich platform photo (DJI_0056.JPG)
 │   └── og-share.jpg            # 1200x630 Open Graph preview image for WhatsApp / social sharing
 └── blogger/
+    ├── pages/about.html        # Redesigned About page (/p/about.html) markup & styles
     └── theme.xml               # Ready-to-import responsive Blogger v3 XML theme
 ```
 
