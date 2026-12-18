@@ -35,7 +35,7 @@
   <b:if cond='data:blog.postImageUrl'>
     <meta expr:content='data:blog.postImageUrl' property='og:image' />
   <b:else/>
-    <meta content='https://1.bp.blogspot.com/-1i1y0K-bDBM/WwSSZsq4XZI/AAAAAAAABbg/dDLZaZ_VB4Y-g_O6cefPGJKqNhtj4NT6gCK4BGAYYCw/w1200/DJI_0056.JPG' property='og:image' />
+    <meta content='https://schuhu.github.io/freedivingzurich.ch/assets/og-share.jpg?v=2' property='og:image' />
   </b:if>
   <meta content='summary_large_image' name='twitter:card' />
 
@@ -361,11 +361,36 @@
       position: relative;
       overflow: hidden;
       background-color: #062d2e;
-      background-image: linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.58) 55%, rgba(6, 45, 46, 0.25) 100%), var(--fz-lake-bg);
+      background-image:
+        linear-gradient(115deg, rgba(4, 28, 29, 0.86) 0%, rgba(6, 45, 46, 0.68) 60%, rgba(6, 45, 46, 0.44) 100%),
+        url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg");
+      background-image:
+        linear-gradient(115deg, rgba(4, 28, 29, 0.86) 0%, rgba(6, 45, 46, 0.68) 60%, rgba(6, 45, 46, 0.44) 100%),
+        image-set(
+          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.avif") type("image/avif") 1x,
+          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.webp") type("image/webp") 1x,
+          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg") type("image/jpeg") 1x
+        );
       background-size: cover;
-      background-position: center 52%;
+      background-position: 62% 55%;
       border-bottom: 1px solid rgba(255, 255, 255, 0.22);
       color: #ffffff;
+    }
+
+    @media (min-width: 680px) {
+      .fz-hero {
+        background-image:
+          linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.70) 46%, rgba(6, 45, 46, 0.18) 70%, rgba(6, 45, 46, 0.08) 100%),
+          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg");
+        background-image:
+          linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.70) 46%, rgba(6, 45, 46, 0.18) 70%, rgba(6, 45, 46, 0.08) 100%),
+          image-set(
+            url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.avif") type("image/avif") 1x,
+            url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.webp") type("image/webp") 1x,
+            url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg") type("image/jpeg") 1x
+          );
+        background-position: 62% 57%;
+      }
     }
 
     .fz-hero-inner {
