@@ -35,7 +35,7 @@
   <b:if cond='data:blog.postImageUrl'>
     <meta expr:content='data:blog.postImageUrl' property='og:image' />
   <b:else/>
-    <meta content='https://schuhu.github.io/freedivingzurich.ch/assets/og-share.jpg?v=2' property='og:image' />
+    <meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggRtYDTWBk9bxSQ0n44YEzE26IUBrjAIzaQ7uffNtLcrATN91C3v-SCV2BIuYCbL2hWr4mFoMRGG-9fTYtdzpMnCSNvX_ABjll1erLmAlAomoa3YJPUGaGktUqUoCeCR5RPdwnumEjt1znKt1HYl_Qs7bcKuyjfv353wrQgT5g47RlXmYpQqypWQrZCSqF/s1200/og-share.jpg' property='og:image' />
   </b:if>
   <meta content='summary_large_image' name='twitter:card' />
 
@@ -363,13 +363,12 @@
       background-color: #062d2e;
       background-image:
         linear-gradient(115deg, rgba(4, 28, 29, 0.86) 0%, rgba(6, 45, 46, 0.68) 60%, rgba(6, 45, 46, 0.44) 100%),
-        url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg");
+        url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg");
       background-image:
         linear-gradient(115deg, rgba(4, 28, 29, 0.86) 0%, rgba(6, 45, 46, 0.68) 60%, rgba(6, 45, 46, 0.44) 100%),
         image-set(
-          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.avif") type("image/avif") 1x,
-          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.webp") type("image/webp") 1x,
-          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg") type("image/jpeg") 1x
+          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600-rw/lake-zurich-bg.jpg") type("image/webp") 1x,
+          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg") type("image/jpeg") 1x
         );
       background-size: cover;
       background-position: 62% 55%;
@@ -381,13 +380,12 @@
       .fz-hero {
         background-image:
           linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.70) 46%, rgba(6, 45, 46, 0.18) 70%, rgba(6, 45, 46, 0.08) 100%),
-          url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg");
+          url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg");
         background-image:
           linear-gradient(100deg, rgba(4, 28, 29, 0.88) 0%, rgba(6, 45, 46, 0.70) 46%, rgba(6, 45, 46, 0.18) 70%, rgba(6, 45, 46, 0.08) 100%),
           image-set(
-            url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.avif") type("image/avif") 1x,
-            url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.webp") type("image/webp") 1x,
-            url("https://schuhu.github.io/freedivingzurich.ch/assets/lake-zurich-bg.jpg") type("image/jpeg") 1x
+            url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600-rw/lake-zurich-bg.jpg") type("image/webp") 1x,
+            url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjHU51_sQLrQ9PxkU4UaRBcslK-6BzVRCjsS0y8NIf_dAlfl8GLswSre2DW1ueF82m61TMrF7NnFzyFSNq8GVfFqAWV_LQQYpRHvZ_jvyIcmudU-OuakkMu9M2IDCBzdPqQO75G1bZltF7YAyngoi8A-F5UBCsH-H8hbnRy7x1mLZA48D0A2oHyz6Bj9KG/s1600/lake-zurich-bg.jpg") type("image/jpeg") 1x
           );
         background-position: 62% 57%;
       }
@@ -572,6 +570,10 @@
       overflow: clip;
       background-color: #062d2e;
       border-bottom: 1px solid var(--fz-border-subtle);
+    }
+
+    .fz-card-media picture {
+      display: contents;
     }
 
     .fz-card-media img {
@@ -1724,7 +1726,10 @@
       <section aria-label='Trainingsübersicht' class='fz-quick-grid'>
         <article class='fz-card'>
           <div class='fz-card-media'>
-            <img alt='Apnoe-Pooltraining bei Freediving Zurich im Hallenbad Oerlikon' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/pool-training.jpg?v=2' width='800' />
+            <picture>
+              <source srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZUoHo9Jn574wmIY93124Lj_GTfc6xBPc07SI6MpRG90gmG8qXbY8EZ6EZjcKT0PozkAtxBCrjWhzI4FFcndK2aCZVIRzV2cZFWOIDR4PYZ68BxBHiOjlW-RFsI7aemfHDsXRF-FC89SQF_HmESdmfn_SdfkBhrNu6jT3d9l718Ksw7CCv99ZwvqzYYPlt/s800-rw/pool-training.jpg' type='image/webp' />
+              <img alt='Apnoe-Pooltraining bei Freediving Zurich im Hallenbad Oerlikon' decoding='async' height='500' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZUoHo9Jn574wmIY93124Lj_GTfc6xBPc07SI6MpRG90gmG8qXbY8EZ6EZjcKT0PozkAtxBCrjWhzI4FFcndK2aCZVIRzV2cZFWOIDR4PYZ68BxBHiOjlW-RFsI7aemfHDsXRF-FC89SQF_HmESdmfn_SdfkBhrNu6jT3d9l718Ksw7CCv99ZwvqzYYPlt/s800/pool-training.jpg' width='800' />
+            </picture>
           </div>
           <div class='fz-card-body'>
             <span class='fz-badge'>Freitag Abend</span>
@@ -1736,7 +1741,10 @@
 
         <article class='fz-card'>
           <div class='fz-card-media'>
-            <img alt='Freediving Training und Duck Dive im Zürichsee bei Sonnenuntergang' decoding='async' height='500' src='https://raw.githubusercontent.com/schuhu/freedivingzurich.ch/main/assets/lake-zurich-training.jpg' width='800' />
+            <picture>
+              <source srcset='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpCXfeSMl7gOWiCdkvjYSVXuFibjczzJE7CkwIIZ-S3ziKbyjPpHpxT9gY6s9iMv5gV2GDAPvj9QuyN5cJMaQ70bVGP0PgD6vVpRVlMKkvNgsO2ai0Cl85A2tC6igHQhVNiAZ4C-d_5ttA5KnlNh4Ne1o21-i_UrhZehj8bKQBRNjjLoLNRSIKNTDZQq-h/s800-rw/lake-zurich-training.jpg' type='image/webp' />
+              <img alt='Freediving Training und Duck Dive im Zürichsee bei Sonnenuntergang' decoding='async' height='500' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpCXfeSMl7gOWiCdkvjYSVXuFibjczzJE7CkwIIZ-S3ziKbyjPpHpxT9gY6s9iMv5gV2GDAPvj9QuyN5cJMaQ70bVGP0PgD6vVpRVlMKkvNgsO2ai0Cl85A2tC6igHQhVNiAZ4C-d_5ttA5KnlNh4Ne1o21-i_UrhZehj8bKQBRNjjLoLNRSIKNTDZQq-h/s800/lake-zurich-training.jpg' width='800' />
+            </picture>
           </div>
           <div class='fz-card-body'>
             <span class='fz-badge'>Dienstag Abend und Sonntag Morgen</span>
