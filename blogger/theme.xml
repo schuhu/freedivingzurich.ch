@@ -661,6 +661,140 @@
       color: var(--fz-badge-ink);
     }
 
+    /* Sub-Navigation Pills for Training Section */
+    .fz-subnav {
+      display: flex;
+      flex-wrap: wrap;
+      flex-wrap: balance;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--fz-border-subtle);
+    }
+
+    .fz-subnav-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--fz-muted);
+      background-color: var(--fz-surface-alt);
+      border: 1px solid var(--fz-border-subtle);
+      text-decoration: none;
+    }
+
+    .fz-subnav-pill:hover {
+      color: var(--fz-ink);
+      border-color: var(--fz-brand-accent);
+    }
+
+    .fz-subnav-pill.is-active,
+    .fz-subnav-pill[aria-current="page"] {
+      color: var(--fz-brand-ink);
+      background-color: var(--fz-badge-bg);
+      border-color: var(--fz-badge-border);
+      font-weight: 700;
+    }
+
+    /* Training Hub Overview Layout (/p/trainings.html) */
+    .fz-hub-lead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.25rem;
+      border-radius: 0.75rem;
+      background-color: var(--fz-surface-alt);
+      border: 1px solid var(--fz-border-subtle);
+    }
+
+    .fz-hub-lead p {
+      margin: 0;
+      flex: 1 1 20rem;
+      font-size: 0.95rem;
+      color: var(--fz-ink);
+    }
+
+    .fz-hub-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    @media (min-width: 620px) {
+      .fz-hub-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .fz-hub-grid .fz-card {
+      position: relative;
+      padding: 0;
+      overflow: clip;
+      display: flex;
+      flex-direction: column;
+      background-color: #ffffff;
+      border: 1.5px solid var(--fz-border);
+      box-shadow: 0 2px 8px rgba(4, 28, 29, 0.08);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .fz-hub-grid .fz-card {
+        transition: transform 0.18s ease, border-color 0.18s ease;
+      }
+    }
+
+    @supports selector(:has(*)) {
+      .fz-hub-grid .fz-card:has(.fz-card-cta:focus-visible) {
+        outline: 3px solid var(--fz-focus);
+        outline-offset: 2px;
+      }
+
+      .fz-hub-grid .fz-card:has(.fz-card-cta:hover) {
+        transform: translateY(-2px);
+        border-color: var(--fz-brand-accent);
+      }
+    }
+
+    .fz-hub-note {
+      padding: 1rem 1.15rem;
+      border-radius: 0.75rem;
+      background-color: var(--fz-badge-bg);
+      border: 1px solid var(--fz-badge-border);
+      color: var(--fz-ink);
+      font-size: 0.9375rem;
+    }
+
+    .fz-hub-note p {
+      margin: 0 0 0.6rem;
+    }
+
+    .fz-hub-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.25rem;
+      font-weight: 700;
+      font-size: 0.9375rem;
+    }
+
+    .fz-hub-links a {
+      color: #0d3b36;
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+      text-decoration-thickness: 1.5px;
+    }
+
+    .fz-hub-links a:hover {
+      color: var(--fz-brand-accent);
+    }
+
     /* Blog Posts & Pages */
     .fz-status-msg {
       margin-bottom: 1rem;
@@ -1110,6 +1244,8 @@
                 <b:loop values='data:links' var='link'>
                   <b:if cond='data:link.isCurrentPage or data:view.url.canonical == data:link.href'>
                     <li class='selected'><a aria-current='page' expr:href='data:link.href'><data:link.title/></a></li>
+                  <b:elseif cond='data:link.href == &quot;https://www.freedivingzurich.ch/p/trainings.html&quot; and (data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/pool-training.html&quot; or data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/see-training.html&quot; or data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/zum-ersten-mal-dabei.html&quot;)'/>
+                    <li class='selected'><a expr:href='data:link.href'><data:link.title/></a></li>
                   <b:else/>
                     <li><a expr:href='data:link.href'><data:link.title/></a></li>
                   </b:if>
@@ -1199,6 +1335,31 @@
 
               <b:loop values='data:posts' var='post'>
                 <article class='fz-card fz-post'>
+                  <b:if cond='data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/trainings.html&quot; or data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/pool-training.html&quot; or data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/see-training.html&quot; or data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/zum-ersten-mal-dabei.html&quot;'>
+                    <nav aria-label='Trainingsbereich' class='fz-subnav'>
+                      <b:if cond='data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/trainings.html&quot;'>
+                        <a aria-current='page' class='fz-subnav-pill is-active' href='/p/trainings.html'>Übersicht</a>
+                      <b:else/>
+                        <a class='fz-subnav-pill' href='/p/trainings.html'>Übersicht</a>
+                      </b:if>
+                      <b:if cond='data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/pool-training.html&quot;'>
+                        <a aria-current='page' class='fz-subnav-pill is-active' href='/p/pool-training.html'>Pooltraining</a>
+                      <b:else/>
+                        <a class='fz-subnav-pill' href='/p/pool-training.html'>Pooltraining</a>
+                      </b:if>
+                      <b:if cond='data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/see-training.html&quot;'>
+                        <a aria-current='page' class='fz-subnav-pill is-active' href='/p/see-training.html'>Seetraining</a>
+                      <b:else/>
+                        <a class='fz-subnav-pill' href='/p/see-training.html'>Seetraining</a>
+                      </b:if>
+                      <b:if cond='data:view.url.canonical == &quot;https://www.freedivingzurich.ch/p/zum-ersten-mal-dabei.html&quot;'>
+                        <a aria-current='page' class='fz-subnav-pill is-active' href='/p/zum-ersten-mal-dabei.html'>Zum ersten Mal dabei?</a>
+                      <b:else/>
+                        <a class='fz-subnav-pill' href='/p/zum-ersten-mal-dabei.html'>Zum ersten Mal dabei?</a>
+                      </b:if>
+                    </nav>
+                  </b:if>
+
                   <b:if cond='not data:view.isPage'>
                     <div class='fz-post-meta'>
                       <time expr:datetime='data:post.date.iso8601'>Veröffentlicht am <b:eval expr='data:post.date format &quot;dd.MM.yyyy&quot;'/> um <b:eval expr='data:post.date format &quot;HH:mm&quot;'/> Uhr</time>
@@ -1608,14 +1769,22 @@
 
       if (!document.querySelector('#PageList1 li.selected')) {
         var curPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
+        var trainingSubpages = {
+          '/p/pool-training.html': true,
+          '/p/see-training.html': true,
+          '/p/zum-ersten-mal-dabei.html': true
+        };
+        var matchPath = trainingSubpages[curPath] ? '/p/trainings.html' : curPath;
         var navLinks = document.querySelectorAll('#PageList1 a[href]');
         for (var j = 0; j < navLinks.length; j++) {
           try {
             var linkPath = (new URL(navLinks[j].href, window.location.href).pathname || '/').replace(/\/+$/, '') || '/';
-            if (linkPath === curPath) {
+            if (linkPath === matchPath) {
               var parentLi = navLinks[j].parentElement;
               if (parentLi && parentLi.tagName === 'LI') parentLi.classList.add('selected');
-              navLinks[j].setAttribute('aria-current', 'page');
+              if (linkPath === curPath) {
+                navLinks[j].setAttribute('aria-current', 'page');
+              }
               break;
             }
           } catch (err) {}
